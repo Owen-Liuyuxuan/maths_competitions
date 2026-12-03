@@ -25,7 +25,7 @@
   $('#mode-note').textContent = D.mode === 'public'
     ? `公开索引版 · 含 ${taughtCount} 题教学标签索引`
     : D.mode === 'pages'
-    ? `在线阅读与教学版 · 中文正文 ${editedCount} 题 · 教学拆解 ${taughtCount} 题（原卷 PDF/切片仅限本地版）`
+    ? `在线阅读与教学版 · 中文正文 ${editedCount} 题 · 教学拆解 ${taughtCount} 题`
     : `中文正文已整理 ${editedCount} 题 · 教学拆解与易错分析 ${taughtCount} 题`;
 
   for (const c of D.competitions) $('#contest').insertAdjacentHTML('beforeend',`<option value="${esc(c.id)}">${esc(c.id)} · ${esc(c.name)}</option>`);
@@ -73,7 +73,7 @@
   function paperCard(r) {
     const ready = r.status === 'downloaded';
     const title = r.title.replace(/_+/g,' ');
-    return `<article class="card"><div class="card-head"><span class="contest-code">${esc(r.contest)}</span><span>${r.year} / ${esc(role[r.role]||r.role)}</span></div><h3>${esc(title)}</h3><p class="desc">${esc(comps[r.contest]?.name)}${r.pages ? ` · ${r.page_range?r.page_range[1]-r.page_range[0]:r.pages} 页` : ''}</p><div class="chips"><span class="chip">${esc(authority[r.authority]||r.authority)}</span><span class="chip ${ready?'':'warn'}">${ready?'已下载':'下载待补'}</span>${r.completeness?`<span class="chip warn">${esc({'partial-preview':'部分预览','partial-recall':'部分回忆版','needs-review':'完整度待核'}[r.completeness]||r.completeness)}</span>`:''}</div><div class="card-bottom">${ready&&D.mode==='local'?link(r.local_path+(r.page_range?'#page='+(r.page_range[0]+1):''),'打开原卷'):link(r.url,'来源文件')}${link(r.source_url,'来源')}</div></article>`;
+    return `<article class="card"><div class="card-head"><span class="contest-code">${esc(r.contest)}</span><span>${r.year} / ${esc(role[r.role]||r.role)}</span></div><h3>${esc(title)}</h3><p class="desc">${esc(comps[r.contest]?.name)}${r.pages ? ` · ${r.page_range?r.page_range[1]-r.page_range[0]:r.pages} 页` : ''}</p><div class="chips"><span class="chip">${esc(authority[r.authority]||r.authority)}</span><span class="chip ${ready?'':'warn'}">${ready?'已下载':'下载待补'}</span>${r.completeness?`<span class="chip warn">${esc({'partial-preview':'部分预览','partial-recall':'部分回忆版','needs-review':'完整度待核'}[r.completeness]||r.completeness)}</span>`:''}</div><div class="card-bottom">${ready&&r.local_path&&(D.mode==='local'||D.mode==='pages')?link(r.local_path+(r.page_range?'#page='+(r.page_range[0]+1):''),'打开原卷'):link(r.url,'来源文件')}${link(r.source_url,'来源')}</div></article>`;
   }
 
   function questionCard(q) {
@@ -209,25 +209,27 @@
       $('#reader-body').innerHTML=`<dl class="provenance"><dt>来源网页</dt><dd>${link(r.source_url,'打开来源网页')}</dd><dt>来源文件</dt><dd>${link(r.url,'打开来源文件')}</dd><dt>归档位置</dt><dd>${esc(r.archive_member||r.local_path||r.id)}</dd><dt>标签与教学标注</dt><dd>${esc(allTags.join(' / '))}</dd><dt>教学记录方式</dt><dd>${q.has_teaching ? '严格盲解（只看原题尝试）→ 对照参考解答复盘拆解' : '待补充'}</dd></dl>`;return;
     }
     if(panel==='solution') {
-      if (q.solution?.segments?.length) {
-        $('#reader-body').innerHTML=`${images(q.solution.segments)}`;
-        return;
-      }
-      if (q.teaching?.solution_breakdown?.length) {
-        const ans = q.teaching.blind_attempt?.final_answer ? `<div class="blind-answer"><strong>参考结论：</strong>${esc(q.teaching.blind_attempt.final_answer)}</div>` : '';
-        $('#reader-body').innerHTML = `
-          <div class="notice">当前为在线版（不含原卷扫描切片），以下为结构化答案拆解；原始文件请见 ${link(r.url||r.source_url,'来源入口')}</div>
-          <div class="teach-shell" style="margin-top:16px">
+      const breakdownHtml = q.teaching?.solution_breakdown?.length ? `
+        <details class="training-hint" ${q.solution?.segments?.length?'':'open'}>
+          <summary>展开「结构化解答步骤与思考动机」</summary>
+          <div class="teach-shell" style="margin-top:12px">
             <section class="teach-section">
-              <h4>解答步骤与思考动机</h4>
               <ol class="teach-list">${q.teaching.solution_breakdown.map(s=>`<li><strong>${esc(s.step)}</strong><p class="motivation"><em>思考动机：</em>${esc(s.motivation)}</p><p>${esc(s.detail)}</p></li>`).join('')}</ol>
             </section>
-            ${ans}
-          </div>`;
+            ${q.teaching.blind_attempt?.final_answer ? `<div class="blind-answer"><strong>参考结论：</strong>${esc(q.teaching.blind_attempt.final_answer)}</div>` : ''}
+          </div>
+        </details>` : '';
+      if (q.solution?.segments?.length) {
+        $('#reader-body').innerHTML=`${images(q.solution.segments)}${breakdownHtml}`;
         if(window.renderMathInElement)window.renderMathInElement($('#reader-body'),MATH_OPTS);
         return;
       }
-      $('#reader-body').innerHTML=`<p class="notice">参考解答原图仅在本地完整版提供。${r.local_path&&D.mode==='local'?' '+link(r.local_path,'查看整卷'):' '+link(r.url||r.source_url,'查看来源入口')}</p>`;return;
+      if (breakdownHtml) {
+        $('#reader-body').innerHTML = `<div class="notice">当前条目暂未切分出独立解答原图，以下为结构化答案拆解；原卷请见 ${r.local_path?link(r.local_path,'打开整卷'):link(r.url||r.source_url,'来源入口')}</div>${breakdownHtml}`;
+        if(window.renderMathInElement)window.renderMathInElement($('#reader-body'),MATH_OPTS);
+        return;
+      }
+      $('#reader-body').innerHTML=`<p class="notice">参考解答尚未单独整理。${r.local_path?' '+link(r.local_path,'查看整卷'):' '+link(r.url||r.source_url,'查看来源入口')}</p>`;return;
     }
     if(panel==='teaching') {
       $('#reader-body').innerHTML = renderTeachingPanel(q);
@@ -244,7 +246,7 @@
       : '';
     const origBox = (q.segments?.length)
       ? `<details class="original"><summary>展开题目原图</summary>${images(q.segments)}</details>`
-      : `<p class="notice" style="margin-top:16px">当前为在线版，不含本地扫描原图切片。${link(r.url||r.source_url,'查看原始来源')}</p>`;
+      : `<p class="notice" style="margin-top:16px">本题尚未切分单题原图。${r.local_path?link(r.local_path,'打开整卷 PDF')+' · ':''}${link(r.url||r.source_url,'查看原始来源')}</p>`;
     $('#reader-body').innerHTML=`${tagBar}${statement}${hintBox}${origBox}`;
     if(window.renderMathInElement)window.renderMathInElement($('#reader-body'),MATH_OPTS);
   }

@@ -42,6 +42,9 @@ def edition_questions(root, resources, questions, render=True):
             q['text'] = item['body_zh']
             for field, regions in [('segments',item.get('question_regions')),('solution',item.get('solution_regions'))]:
                 if regions is None: continue
+                pdf_exists = (root / resource['local_path']).is_file() if resource.get('local_path') else False
+                if render and not pdf_exists:
+                    continue
                 segments = []
                 for i, region in enumerate(regions):
                     rel = f'derived/editorial/{qid}/{field}-{i+1}.png'

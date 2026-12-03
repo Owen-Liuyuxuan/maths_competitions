@@ -23,9 +23,17 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python scripts/build.py --public
-      - run: python scripts/build.py --pages
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: python scripts/validate.py --metadata-only
+      - name: Download binary assets from GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download assets-v1 --pattern 'originals.tar.gz' --pattern 'derived.tar.gz' --pattern 'questions-local.json' --dir /tmp/assets
+          tar -xzf /tmp/assets/originals.tar.gz
+          tar -xzf /tmp/assets/derived.tar.gz
+          cp /tmp/assets/questions-local.json catalog/questions.json
+      - run: python scripts/build.py --pages
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
