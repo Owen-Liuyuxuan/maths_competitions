@@ -1,0 +1,3077 @@
+{
+  "chsmo-2020-B-round1-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化。处理含多个不同底数的对数方程时，先观察各底数是否为同一基数的幂（或是否有共同因子），通过换底公式与对数拆项将其统一为同一未知元 \\(t = \\log_{a} x\\) 的代数方程，是快速破题的基本功。"
+  },
+  "chsmo-2020-B-round1-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R2",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、局部-整体转化。在解析几何小题中，遇到“三点定圆”或“圆上点到某定点距离最值”时，切忌一上来就硬算圆的一般方程；应先检验定点是否在圆上，并利用斜率或向量数量积敏锐捕捉直角三角形的斜边（即外接圆直径），往往能实现几秒钟口算破题。"
+  },
+  "chsmo-2020-B-round1-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "combinatorics_core"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：极端原理、局部-整体转化。计数含\"连续段\"\"区间\"结构的子集问题时，优先考虑用最小元与最大元（双端点）建立与集合的一一对应，往往能把复杂的分类求和简化为一步组合数 \\(\\binom{n}{2}\\)。"
+  },
+  "chsmo-2020-B-round1-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R3",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、变量代换与重参数化。遇到形如 \\(\\sin^{2n}\\theta + \\cos^{2n}\\theta\\) 的对称三角高次式，先令 \\(x=\\sin^2\\theta, y=\\cos^2\\theta\\) 并结合 \\(x+y=1\\) 将其表为仅含 \\(xy = \\frac{1}{4}\\sin^2 2\\theta\\) 的多项式，能同时实现“降次”与“升角”，是竞赛一试三角恒等变形的高效通法。"
+  },
+  "chsmo-2020-images-01a0295f88-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2020-images-01a0295f88-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform",
+      "c_triangle_centers_vec"
+    ],
+    "study_note": "重点训练方法：对称与轮换。对于涉及椭圆焦点 \\(F_1, F_2\\) 的向量数量积问题，既要善用对称性“不妨设”标准位置，也可以记住极化恒等式 \\(\\overrightarrow{PF_1} \\cdot \\overrightarrow{PF_2} = |PO|^2 - c^2\\) 来快速心算并交叉验算，同时在求齐次比值时优先观察能否整体代入而非急于单解各参数。"
+  },
+  "chsmo-2020-images-3540b54fb7-combined-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：局部-整体转化、对称与轮换。遇到“常数 \\(1\\) 与对数加减”或“分母为对数之和”的求值问题，优先将 \\(1\\) 写成同底对数合并化简，再结合换底公式的倒数性质 \\(\\frac{1}{\\log_a b}=\\log_b a\\) 将不同底的倒数对数转化为同底对数求和。"
+  },
+  "chsmo-2020-images-caee89abcb-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2020-images-caee89abcb-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2020-images-caee89abcb-combined-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：极端原理。在计数连续整数区间或有序离散子集时，利用“最小元与最大元”建立与 \\(\\binom{n}{2}\\) 的一一对应，往往能一步绕开繁琐的分类求和；解题后用 \\(n = 3\\) 等小例子验证可有效避免边界与重漏错误。"
+  },
+  "chsmo-2020-images-caee89abcb-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2020-images-caee89abcb-combined-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：对称与轮换、局部-整体转化。遇到“按某指标非严格单调排列”的计数问题时，核心策略是先按指标值划分等价类以锁定各组的位置区间，再在各等价类内部做全排列并利用乘法原理相乘；同时别忘了去根号（如用 \\(|z|^2\\) 替代 \\(|z|\\)）并核查所有元素是否存在意外的指标相等情形。"
+  },
+  "chsmo-2021-images-56c694447d-combined-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：反证与分类讨论。面对小规模集合的描述法问题，先看清代表元与约束条件再按字典序分类枚举，是竞赛基础题中兼顾速度与准确率的最稳妥策略。"
+  },
+  "chsmo-2021-images-56c694447d-combined-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-56c694447d-combined-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、局部-整体转化。在解三角形与一元二次方程结合的题目中，应优先识别待求量能否表示为两根的对称式，利用韦达定理与内角和关系实现“设而不求、整体转化”，同时紧扣内角范围完成三角函数符号与三角形存在性的双重检验。"
+  },
+  "chsmo-2021-images-56c694447d-combined-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（几何）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-7b1fdef7db-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2021-images-7b1fdef7db-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2021-images-7b1fdef7db-combined-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（代数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2021-images-7b1fdef7db-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2021-images-7b1fdef7db-combined-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（几何、概率统计）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（概率统计）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q6": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q7": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q8": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（几何、组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q9": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q10": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（几何）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2021-images-b016f52da7-combined-q11": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（代数、几何）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-0dc02b9475-combined-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-0dc02b9475-combined-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-2babc5fb73-combined-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（数论、组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q6": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q7": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何、概率统计）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q8": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q9": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q10": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-6f05e4f299-combined-q11": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-7b42f7df23-combined-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（代数）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-7b42f7df23-combined-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-7b42f7df23-combined-q3": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（数论、组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-7b42f7df23-combined-q4": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（数论）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-a6617b7ae0-combined-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（代数）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-a6617b7ae0-combined-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-a6617b7ae0-combined-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（代数）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2022-images-d711dc5d61-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d711dc5d61-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d711dc5d61-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d711dc5d61-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（概率统计）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d8ad2065dd-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d8ad2065dd-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-d8ad2065dd-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "combinatorics_core"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（概率统计、组合）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-db5bb1b9f0-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-db5bb1b9f0-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-db5bb1b9f0-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数、概率统计）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-db5bb1b9f0-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2022-images-db5bb1b9f0-combined-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-38003b909e-combined-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（代数、几何、数论、组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（数论）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（代数）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q6": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q7": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-a2d4e369ee-combined-q8": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2023-images-b2138d1272-combined-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（数论）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2023-images-b2ea5f5392-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题（几何、概率统计）：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化、反证与分类讨论。处理等比数列参数范围问题时，利用已知等式消元将目标量转化为单变量（通常是公比 \\(q\\)）函数是核心路径；求值域时务必严格追踪等比数列隐含的非零限制（\\(a_1 \\neq 0, q \\neq 0\\)）及开区间端点对结果区间开闭性的影响。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：对称与轮换、反证与分类讨论。处理“含参区间交集”问题时，先画数轴并用对称性、单侧性（有限端点个数）刻画各集合的几何形态，往往能直接锁定交集边界的归属，避免盲目代入求根公式或冗长的代数分类。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "联赛一试训练题：建议限时 6–12 分钟完成，重点检验解题速度与边界/定义域条件。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、局部-整体转化。当离散概率分布具有等差（或中心对称）结构时，优先关注下标互补事件（如 \\(a+b=7\\)）与对角事件（如 \\(a=b\\)）之间的完全平方配对关系，往往能“设而不求”地用整体定和直接消去公差．"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q6": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化、局部-整体转化、放缩与估值。面对“周期函数与单调函数复合”的零点计数问题，应先通过严格单调换元还原出周期区间，再借助左闭右开整周期拆分、区间包含不等式 \\(0 \\le n \\le m\\) 以及“整周期减余项”的补集思想，在不依赖具体解析式的情况下锁定答案。"
+  },
+  "chsmo-2024-images-0736d4193f-combined-q7": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R2",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform",
+      "c_triangle_centers_vec"
+    ],
+    "study_note": "重点训练方法：放缩与估值、辅助线与几何变换。处理三角形外心与边向量的数量积时，切忌盲目求外心坐标，而应利用外心在各边垂直平分线上的几何特征，通过“取中点作投影”将 \\(\\overrightarrow{PO}\\cdot\\overrightarrow{AB}\\) 瞬间转化为中线相关式 \\(\\frac{|PB|^2-|PA|^2}{2}\\)；而在圆锥曲线中遇到焦半径 \\(u,v\\) 与焦距 \\(d\\) 的齐次最值问题时，柯西不等式与三角不等式检验是标准组合拳。"
+  },
+  "chsmo-2024-images-19e252a311-combined-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：奇偶与同余、对称与轮换。处理正多边形、超立方体等对称图上的随机游走问题时，优先寻找能将“位置依赖的转移”脱耦为“位置无关的独立坐标选择（如横/纵、顺/逆）”的代数模型，并善用奇偶性、同余和二部图对称性直接锁定终态分布。"
+  },
+  "chsmo-2024-images-7bc04952c9-combined-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：反证与分类讨论、构造与反例、放缩与估值。面对 \\(\\min\\{g(x), h(x)\\}\\) 型极值问题，除先借周期性与对称性缩域、再分参数奇偶试探外，“构造候选点 \\(M\\) + 反证法假设 \\(g(x) > M\\) 且 \\(h(x) > M\\) 导出矛盾”是将多段锯齿函数化繁为简的利器。"
+  },
+  "chsmo-2024-images-ab69f49935-combined-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：放缩与估值、构造与反例、奇偶与同余。面对“对所有正整数 \\(n\\) 均成立”的最值问题，一方面可以通过前几项的局部制约（如本题的 \\(a_1, a_2\\)）快速锁定严密上界，另一方面可由取等条件反推参数并借助同余或二项式展开构造出满足全部无穷约束的极端例子。"
+  },
+  "chsmo-2024-images-ab69f49935-combined-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。当两个圆相切（或相交）且待证四点共圆的四个点分属这两个圆时，应优先考虑两圆的根轴（公切线或公共弦）：将两圆上各自两点连线的交点锁定在根轴上（证明两交点重合），再借助根轴上点对两圆的等幂性，往往比直接死算圆周角更为简洁有力。"
+  },
+  "chsmo-2024-images-ab69f49935-combined-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_tangent",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：构造与反例、奇偶与同余、极端原理。在网格染色与连通性极值问题中，证明存在性（下界）常可用“固定连通骨架+对偶互补构造”配合平均值原理一步击破；而证明任意连通集的上界时，先用极小距离调整法把集合扩充为极值结构（如包含全部同色格），再利用对角线（\\(i+j=\\text{定值}\\)）作拓扑割集，是处理网格连通与差值估计的强力组合利器。"
+  },
+  "chsmo-2024-images-ab69f49935-combined-q4": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（数论）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "cmo-2020-compilation-extract-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（代数、数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2020-compilation-extract-questions-q2": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2020-compilation-extract-questions-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2020-compilation-extract-questions-q4": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [],
+    "subtopic": "X4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（几何）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2020-compilation-extract-questions-q5": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [],
+    "subtopic": "X4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2020-compilation-extract-questions-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2021-compilation-extract-questions-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_transform"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、辅助线与几何变换、反证与分类讨论。处理含多个联动点与内切（外接）圆心的几何轨迹问题时，应先利用图形对称性与基本几何定理将所求点与核心动点通过定比（位似、旋转相似等几何变换）关联起来，确定轨迹所在的完整曲线后，再将题目的“非退化”与“凸性”限制精确转化为三角形内角或位置不等式，分情况截出真正有效的轨迹范围。"
+  },
+  "cmo-2021-compilation-extract-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（代数）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2021-compilation-extract-questions-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2021-compilation-extract-questions-q4": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [],
+    "subtopic": "X4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2021-compilation-extract-questions-q5": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [],
+    "subtopic": "X4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2021-compilation-extract-questions-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（代数）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（几何）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q3": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论、组合）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q4": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [],
+    "subtopic": "X4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（几何）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q5": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2022-compilation-extract-questions-q6": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（组合）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2023-images-db13680339-combined-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（代数、数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2023-images-db13680339-combined-q2": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2023-images-db13680339-combined-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "全国决赛（CMO）真题（数论）：先构造小规模特例寻找结构不变量，再完成双边封口证明。"
+  },
+  "cmo-2024-both-days-combined-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：归纳与递推、放缩与估值、极端原理。处理分段取整递推数列时，一要紧盯阈值两侧的单调与跨界估算（特别注意无理性对严格不等式的保证），二要善于从临界状态（如 \\(\\lfloor \\frac{L+1}{\\alpha} \\rfloor\\)）或极端状态（如周期极大值 \\(t\\)）入手将复杂数值轨迹转化为清晰的状态机交替转移。"
+  },
+  "cmo-2024-both-days-combined-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_chicken_claw",
+      "c_ceva_trig"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、局部-整体转化。面对“三条直线共点”的平面几何题，首先应寻找其中一条直线（如中位线 \\(LN\\)）上由另一几何对象（如 \\(ID\\) 中点）自然诱导的特殊点作为候选交点，再把共点问题拆解为“方向平行”与“投影算长”两个局部子命题逐一击破。"
+  },
+  "cmo-2024-both-days-combined-q3": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：放缩与估值、概率方法与算两次、极端原理。面对涉及最小公倍数 \\(M = \\mathrm{lcm}(a_1, \\dots, a_n)\\) 与“极小性”的数论组合最值问题时，既可以通过“删去冗余模数 + 交换求和次序（算两次）”并借助 \\((x, M)\\) 放大分式部分下界来破局，也可以通过“构造整除链 \\(L_1 \\mid L_2 \\mid \\dots \\mid L_m \\mid M\\)”将原本重叠的模数转化为乘积不超限的逐步筛除。"
+  },
+  "cmo-2024-both-days-combined-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：构造与反例、辅助线与几何变换、反证与分类讨论。面对平环面（小数距离或周期边界）上的极值点集问题，核心思路是利用平移不变性将一点固定为参考原点、其余点收入基本单位区域，再结合极值构型的对称节点去构造“直径不超过目标阈值”的覆盖剖分（几何法）或紧致不等式链（代数法）。"
+  },
+  "cmo-2024-both-days-combined-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_qr",
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：构造与反例、奇偶与同余、放缩与估值。面对“要求在无穷多素数上成立或不成立”的数论组合题，不要急于求一般充要条件，而应将整除映射图论化，并抓住 \\(p-1\\) 的关键素因子（此处为 \\(v_2(p-1)\\)）构造结构最简单的极端素数族：一边用“对折排列”把单圈带宽压到常数，一边用“\\(n\\) 步汇于 \\(1\\) 的指数级点集”配合三角不等式与抽屉原理制造矛盾。"
+  },
+  "cmo-2024-both-days-combined-q6": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：放缩与估值、构造与反例、反证与分类讨论。面对多阶矩约束下的极差最值与定量稳定性问题，应先通过平移与“两点极值模型”锁定特征方程和极限分布，再用在极限点处取重零点（或导数为零）的低次多项式将一阶误差自动消去，将结构误差转化为无理数逼近与平方偏离之间的矛盾。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：放缩与估值、构造与反例、反证与分类讨论。处理复平面上无限区域映射到有界带状（或有界）区域的多项式问题时，核心抓手是“角度避让 + 主项主导”：利用非退化辐角区间保证最高次项不落入临界方向，再在 \\(|z| > 1\\) 的前提下用反向三角不等式定量压制低次余项。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis"
+    ],
+    "study_note": "重点训练方法：放缩与估值、辅助线与几何变换、变量代换与重参数化。在圆几何中，遇到两点对同一圆的幂满足特殊线性关系时，尝试联立圆幂式往往能诱导出隐藏的不等式取等条件；而当所求点由垂线与中线（或连心线）交点定义时，从反演共轭位置预设目标点并结合“同一法”与根心定理，是打通纯几何证明的高效路径。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_char_root"
+    ],
+    "study_note": "重点训练方法：归纳与递推、放缩与估值、构造与反例。面对“带条件限制的交互平均/配对最值”问题，构造端往往可以通过小规模枚举发现“按序扫描”的网格结构并借助概率/组合和式精确求解，而严格的上界证明既可以通过“放宽约束 + 分散化调整引理”将任意操作规范化，也可以利用操作本身的线性性将局部操作拆分为极端 \\(0/1\\) 状态的平均后直接归纳。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：不变量与单调量、放缩与估值、构造与反例。在纸牌或队列移动类的组合最值问题中，当部分元素会在边界反复进出形成“循环”时，应尝试忽略元素具体身份、改用“每种颜色保留代表元，其余视为冗余（贴标签）”或“联合颜色数与最值位置构造势函数”的视角，把看似可逆的局部移动转化为整体不可逆的单调消耗。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q5": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_karamata",
+      "c_schur"
+    ],
+    "study_note": "重点训练方法：变量代换与重参数化、放缩与估值、构造与反例。面对带渐近量词“存在 \\(N(\\lambda)\\)”的对称不等式，既可以通过中心化代换 \\(d_i = x_i - \\frac{1}{n}\\) 消去平衡点处的常数项并结合边界约束 \\(d_i \\ge -\\frac{1}{n}\\) 放缩，也可以直接化成幂和 \\(S_2, S_3\\) 后用柯西-施瓦茨不等式 \\(S_3 \\ge S_2^2\\) 解决；同时务必检查有限 \\(n\\) 下阈值函数是从左侧还是右侧趋近极限，避免在临界值处失分。"
+  },
+  "cmo-2025-images-ba37a1fa50-combined-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N4",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root",
+      "c_lte",
+      "c_order"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、变量代换与重参数化、局部-整体转化。处理模合数 \\(n\\) 的线性递推与排列构造问题时，先借助归一化与变量代换（或移位算子）将局部特征多项式化为标准形，再通过中国剩余定理拆解到各素数幂 \\(p^\\beta \\parallel n\\) 上做 \\(p\\)-进赋值分析，并时刻警惕小素数（如 \\(p=3\\)）在高次幂下因阶乘估值紧绷而产生的退化分支。"
+  },
+  "chsmo-2025-scoped-A-additional-questions-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis",
+      "c_ceva_trig"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。在证明几何三线共点且已知某边切点时，塞瓦定理常与“二次关系提取单根比值”的技巧联合使用：既可借助延长交点的圆幂与恒等变形 \\(\\frac{a-\\sqrt{ab}}{\\sqrt{ab}-b}=\\sqrt{\\frac{a}{b}}\\)，也可采用面积比双算消去三角函数或中心圆幂结合斯图尔特定理，后者还能彻底规避平行退化情形。"
+  },
+  "chsmo-2025-scoped-A-additional-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_tangent",
+      "c_karamata"
+    ],
+    "study_note": "重点训练方法：放缩与估值、反证与分类讨论。面对带有单调序列 \\(x_1 \\ge \\cdots \\ge x_n \\ge 0\\) 的局部和下界证明，应敏锐捕捉反证假设下“\\(0 \\le x_i < 1 \\implies x_i^m \\le x_i^2\\)”的降幂契机，并以分界项 \\(x_k\\) 作为枢纽，将尾部和用一次和上界收束后，再对头部采用差值线性化放缩或下凸函数端点估值完成收尾。"
+  },
+  "chsmo-2025-scoped-A-additional-questions-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "重点训练方法：构造与反例、奇偶与同余、归纳与递推。面对“十进制删数/改数并保持整除”的数论构造题，核心策略是先用末位与数字和排除小素数障碍，再按与 \\(10\\) 是否互素将模数拆解为 \\(p^\\alpha d\\)（右端控 \\(p^\\alpha\\)、左端控 \\(d\\)），借助差分公式 \\(N - N_i = (9\\cdot \\text{前缀} + i)\\cdot 10^{l_i}\\) 实现从左向右的无冲突逐段构造。"
+  },
+  "chsmo-2025-scoped-A-additional-questions-q4": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_lte",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：放缩与估值、构造与反例、反证与分类讨论。面对“部分约数信息能否唯一确定正整数”的数论信息问题，既可以从已知约数集合反推单个素因子的 \\(p\\)-进赋值（利用比例不等式与整除唯一性锁定低次素因子），也可以转化为“两不同等约数个数整数的最大公约数的约数个数上界”来整体求解。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化。当多个对数的底数与系数同为某一基数的幂时，优先统一换底并作整体代换 \\(t = \\log_a x\\)，能迅速将看似复杂的对数方程降维为标准的多项式或线性方程求解。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：不变量与单调量、放缩与估值。处理形如 \\(B=\\{f(a)\\mid a\\in A\\}\\) 的集合计数与并交问题时，核心抓手是“单调性+临界估值”：单调性不仅能保证像集元素无重（\\(|B|=|A|\\)），还能将超越不等式的求解直接简化为对边界整数值的验证。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R2",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform"
+    ],
+    "study_note": "重点训练方法：不变量与单调量、局部-整体转化。遇到涉及双圆锥曲线与焦点三角形周长的几何问题时，应先比对半焦距判断两曲线是否共焦点，再利用圆锥曲线第一定义对线段作整体代换消元，从而避免陷入繁琐的坐标联立计算。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe"
+    ],
+    "study_note": "重点训练方法：对称与轮换。当题目同时给出若干含 \\(f(x)\\) 的表达式的奇偶性（或关于某点的对称性）时，优先将 \\(f(x)\\) 与 \\(f(-x)\\) 视为两个未知量联立消元，往往能直接解出 \\(f(x)\\) 的解析式；运算中尽量先用整式移项消元以免去分母为零的讨论，并在求出结果后随手回代验证充分性。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R3",
+    "tier": "L1",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、变量代换与重参数化。处理形如 \\(z^k \\in \\mathbb{R}\\) 的复数幂次问题时，优先通过通分或求正切把底数化为标准三角形式 \\(r(\\cos\\theta + i\\sin\\theta)\\)；同时敏锐捕捉角度间的和差倍半关系（如 \\(20^\\circ + 25^\\circ = 45^\\circ\\) 意味着二倍角互余），往往能将非特殊角复数化为清晰明确的辐角。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q6": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "combinatorics_core"
+    ],
+    "subtopic": "R4",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：反证与分类讨论。处理含“任意几何体”的概率或计数问题时，应先提取定义赋予的必然结构（如侧棱平行、对应边平行），再通过等价类划分把无限的几何形变转化为有限且不重不漏的组合分类。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q7": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R3",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_triangle_centers_vec"
+    ],
+    "study_note": "重点训练方法：反证与分类讨论、变量代换与重参数化、构造与反例。遇到“单位向量数量积 + 取整函数”的混合等式时，首要反应是利用数量积的有界性 \\(\\vec a \\cdot \\vec b \\in [-1, 1]\\) 结合右端的整数性实现离散分类；而在平面正交单位向量背景下，建立标准正交基并用单位圆参数 \\((\\cos\\theta, \\sin\\theta)\\) 刻画第三个单位向量，能将抽象向量模长直接转化为初等三角函数值域问题。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q8": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：放缩与估值、奇偶与同余、对称与轮换。处理多位数加法中的数字排列计数问题时，应优先按十进制位值将同一数位打包成集合变量，利用总和与上下界锁定各数位和，再结合“先分划集合、后乘内部排列”的两步策略实现降维计数。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q9": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform",
+      "c_triangle_centers_vec"
+    ],
+    "study_note": "重点训练方法：反证与分类讨论、变量代换与重参数化。面对含绝对值的解析几何曲线，应先分段去绝对值画图识别退化分支，再结合曲线凸性与向量符号排除无关位置组合；涉及抛物线上的中点与坐标运算时，选用 \\((t^2,2t)\\) 参数化往往能化繁为简、直击本质。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q10": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R4",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、变量代换与重参数化、放缩与估值。求“空间定点到某平面内动直线的距离最小值”时，优先考虑作该点到平面的垂线段（正投影）来锁定下界并检验投影点是否落入动直线轨迹；若采用解析计算，则应利用 \\(x+y=2\\) 的对称性设 \\(1\\pm t\\) 简化根式。"
+  },
+  "chsmo-2025-scoped-A-round1-questions-q11": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_tangent"
+    ],
+    "study_note": "重点训练方法：放缩与估值、反证与分类讨论。遇到含多倍角正弦的分式不等式时，先通过去分母展开观察各项的互补趋势，再将角折叠到 \\(\\left(0,\\frac{\\pi}{2}\\right]\\) 上，围绕阈值实施“小角比单调、大角用凸性（约当不等式 \\(\\sin x\\ge\\frac{2}{\\pi}x\\)）”的分段放缩，是处理此类三角估值题的利器。"
+  },
+  "chsmo-2026-images-6383343cd3-combined-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：辅助线与几何变换。面对点线繁多的几何构造证明题，切忌一上来就设坐标或硬算角度，而应先沿作图顺序梳理出单向依赖链，再利用“半径连线 + 直径对直角 + 平行相似比”把计算拆解为若干独立的小直角三角形。"
+  },
+  "chsmo-2026-images-6383343cd3-combined-q2": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：变量代换与重参数化、构造与反例、反证与分类讨论。遇到刻画“任意两点间连续段和”的条件时，引入前缀和 \\(s_j = \\sum_{i=1}^{j-1} x_i\\) 能把边权求和转化为点位差分 \\(s_\\ell - s_k\\)，瞬间将动态的局部抵消问题变成静态的点位等价类划分问题；同时计数类充要刻画题务必做到“必要性严密排除，充分性显式构造”。"
+  },
+  "chsmo-2026-images-6383343cd3-combined-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [
+      "c_lte",
+      "c_order"
+    ],
+    "study_note": "重点训练方法：极端原理、放缩与估值、构造与反例。处理“全体约数排序与组合性质”问题时，应优先抓取最小素因子 \\(p=d_2\\) 与最大真约数 \\(t=d_{m-1}=n/p\\) 这对极端约数，利用区间 \\((1,p)\\) 与 \\((t,n)\\) 中均无约数的空隙特性以及“任一合数约数至少为 \\(p^2\\)”的下界来迅速锁定 \\(n\\) 的结构。"
+  },
+  "chsmo-2026-images-6383343cd3-combined-q4": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：放缩与估值、反证与分类讨论。面对带“下标和下界”的有序数列不等式，先用单调性锁定和等于下界的极小下标组合，再利用有序性消元并借“第一问（或配方法）”将多元和压成单一主变量的函数；在端点处检验等号（如 \\(x=1\\) 处取等）往往是寻找高精度有理放缩上界（如待定一次函数 \\(\\frac{2x+4}{3}\\) 或均值放缩 \\(\\frac{x^2+7}{4}\\)）的关键线索。"
+  },
+  "chsmo-2026-scoped-A-additional-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [
+      "c_lte"
+    ],
+    "study_note": "联赛加试真题（分类、数论、等差数列、约数）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2026-scoped-A-additional-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "联赛加试真题（圆的切线、外心与垂心、平面几何、角度关系）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2026-scoped-A-additional-questions-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "联赛加试真题（不等式、代数、有序数列）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2026-scoped-A-additional-questions-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "联赛加试真题（方格覆盖、极值、线性规划、组合）：先按母题框架试探 20 分钟，注重证明过程严密性与分类完备性。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q1": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R3",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_triangle_centers_vec",
+      "c_titu"
+    ],
+    "study_note": "重点训练方法：放缩与估值。处理多向量模长与数量积问题时，应优先检查已知内积是否达到柯西-施瓦茨上界 \\(\\pm|\\vec a||\\vec b|\\)——一旦取等，两向量的共线与方向便被唯一锁定，往往能将问题瞬间降维为简单的线性代换。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q2": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化、局部-整体转化。面对“四项成等差数列”且仅有一项含未知参数的问题，先用不含参数的前三项（结合项差结构整体消元）定出数列与单个基准参数（如公差 \\(d\\)）的比例关系，再用后三项的等差中项关系求解参数，最后务必借助非零条件验证分母不为零。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q3": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R3",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：局部-整体转化、对称与轮换。面对关于三角形两角的对称/对偶三角条件而只求第三角三角函数值的问题时，应先通过 \\(A+B=\\pi-C\\) 把目标表示为两角的函数，再通过分式拆项或切化弦直接匹配已知整体结构，切忌急于联立求解单角。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q4": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R5",
+    "tier": "L1",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_qr",
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、反证与分类讨论。处理动态增长的集合计数问题时，先把并集拆成“连续段”与“等差子列”，再按元素首次进入集合的时间阈值从小到大排列，既能防止并集重复计数，也能防止漏掉不同步增长带来的提前或同步进入情形。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q5": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [],
+    "subtopic": "R2",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_polar_conic",
+      "c_affine_transform"
+    ],
+    "study_note": "重点训练方法：对称与轮换、辅助线与几何变换。遇到“两条不重合平行线到某定点距离相等”时，直接转化为“两直线关于该定点中心对称”，再把一条线上的已知点对称到另一条线上凑成两点定线，比设斜率解绝对值方程更简洁且天然避开斜率不存在与重合伪解的陷阱。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q6": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：变量代换与重参数化。处理含有复数模的方程时，先抓住“复数的模必为非负实数”这一结构特征，通过比较实部与虚部往往能直接降维；而在两次平方解无理方程的过程中，务必全程紧盯符号条件并检验，避免产生增根。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q7": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R1",
+    "tier": "L1",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、不变量与单调量、放缩与估值。处理含 \\(\\{x\\}\\) 的离散分式最值时，优先思考“平移整数倍不改变小数部分”的调整法（如 \\(n \\mapsto n-m\\)），往往能一举压缩变量区间，再结合比值函数的单调性与整数边界的临界分段完成求解。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q8": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "combinatorics_core"
+    ],
+    "subtopic": "R4",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：概率方法与算两次、对称与轮换、反证与分类讨论。遇到“至少有一个……且总资源平分”的几何染色或计数问题时，先把未选元素染成对偶色以建立对称性，往往能借助“无平局”与抽屉原理瞬间锁定极端构型，再通过局部共面/共点的双算不等式快速完成唯一性证明与精确计数。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q9": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_order"
+    ],
+    "study_note": "重点训练方法：放缩与估值、构造与反例。面对含参方程组的“存在性最值”问题，优先观察各变量之间的代数关联与值域自由度，通过消去自由度不受限的变量（如正实数的对数 \\(\\log_2 y \\in \\mathbb{R}\\)）降维至熟悉的基本不等式模型，并务必回代验证取等时所有变量均落在定义域内。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q10": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "R4",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：放缩与估值、局部-整体转化。面对三维多球相切与计数问题，应先通过对称性与边界紧致性逐层锁定球心所在的低维流形（轴线、中垂面、圆周），借助轴截面求参数、赤道截面化计数为视角和，最后用三倍角公式或 \\(\\theta > \\sin\\theta\\) 等严格放缩完成临界整数的上下界夹逼。"
+  },
+  "chsmo-2026-scoped-A-round1-questions-q11": {
+    "primary_topic": "round1_bridge",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "R5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：放缩与估值、对称与轮换、构造与反例。面对“步长受限的实数列 + 子列满足等比/等差关系”的问题，作差是消除整体平移自由度并提取有理/整除信息的关键钥匙；而在求最值与计数时，利用倒序对称性简化情形并严格核对极值取等条件及充分性，就能既稳又快地锁定全部构造。"
+  },
+  "egmo-2020-day1-English-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N4",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root",
+      "c_lte"
+    ],
+    "study_note": "重点训练方法：归纳与递推、奇偶与同余、放缩与估值。处理线性递推数列的整除性或 \\(p\\)-adic 赋值问题时，应将孤立的低幂次项移至一侧得到估值不等式（如 \\(v_{n+1} \\ge \\min(v_n + 2, v_{n+2} + 1)\\)），再通过两端向内收缩的区间归纳或单向链式传导锁定特定下标的整除阶数。"
+  },
+  "egmo-2020-day1-English-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_karamata",
+      "c_schur"
+    ],
+    "study_note": "重点训练方法：放缩与估值、局部-整体转化、变量代换与重参数化。面对含重排与极差限制的多元求和等式，先用对称改写将目标转化为“逐项局部不等式”，再结合极值试探找准取等构型以指导放缩或配方方向，是处理此类竞赛代数题的通法。"
+  },
+  "egmo-2020-day1-English-questions-q3": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_ceva_trig"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、不变量与单调量、对称与轮换。面对多边形中“隔角相等”或“特殊角周期出现”的几何题时，延拓边线将其嵌入高对称性的辅助三角形（如等边三角形）往往能化繁为简；同时，利用“有向距离+不变量”（如全平面推广的 Viviani 定理）是处理三线共点与避免内外位置讨论的有力工具。"
+  },
+  "egmo-2020-day2-English-questions-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_char_root",
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：归纳与递推、放缩与估值、构造与反例。在排列不等式与计数递推问题中，一方面可用“最小坏前缀”建立全排列的唯一分解递推；另一方面在构造 \\(n\\) 倍单射时，若极值元素（如 \\(1\\) 或 \\(n\\)）在首尾受阻，不妨改用“非极值关键元素”（如本例中的 \\(2\\)）来消除边界障碍。"
+  },
+  "egmo-2020-day2-English-questions-q5": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_chicken_claw"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。当平面几何题同时出现“与外接圆半径相等的线段（\\(PA=R\\)）”和“等腰条件（\\(PB=PC\\)）”时，应主动引入外心 \\(O\\) 寻找四点共圆与等腰梯形/菱形结构；而在证明三角形内心时，鸡爪定理（弧中点圆与角平分线交点）与利用对称轴将内角平分线转化为已知圆周角，是两类极具威力的通法。"
+  },
+  "egmo-2020-day2-English-questions-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root",
+      "c_qr"
+    ],
+    "study_note": "重点训练方法：归纳与递推、奇偶与同余、放缩与估值。面对“递推数列每一项都是完全平方数”的参数问题，一方面可以尝试寻找令三阶递推退化的模数 \\(p\\)（如取 \\(p\\mid m-1\\)）并结合二次剩余个数制造同余矛盾，另一方面也可以考察 \\(a_ka_{k+2}\\) 这类次数为偶数的多项式乘积，用首项配方后的相邻平方夹逼快速锁死参数。"
+  },
+  "egmo-2021-day1-English-questions-q1": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "重点训练方法：归纳与递推、构造与反例、奇偶与同余。当题中给定的数论/组合操作具有对称性（或双向等价性）且目标数值巨大而具体时，切忌针对大数做特殊计算，而应通过构造基本算子（如 \\(k \\leftrightarrow 2k\\) 与 \\(k \\leftrightarrow 2k+1\\)）证明全体对象与 \\(1\\) 连通，借助“全局连通”一举解决。"
+  },
+  "egmo-2021-day1-English-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe"
+    ],
+    "study_note": "重点训练方法：归纳与递推、变量代换与重参数化、局部-整体转化。面对 \\(\\mathbb Q\\to\\mathbb Q\\) 上带自由平移变量 \\(y\\) 的函数方程，先对平移量做正负整数倍迭代得到 \\(f(y+nA)=f(y)+nB\\)，再充分利用有理数可表为 \\(\\frac{p}{q}\\)（如取 \\(n=pq,\\,x=\\frac{1}{q}\\) 证满射，或通分比较整数倍）是从整数性质跨越到全局线性解的经典通法。"
+  },
+  "egmo-2021-day1-English-questions-q3": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。处理具有双高线与对称角条件的四点共圆难题时，除了直接用正弦定理算角，更应尝试引入垂心并使用“同一法”锁定隐含圆，再通过构造局部垂心配合圆幂定理或轴对称实现精巧导角。"
+  },
+  "egmo-2021-day2-English-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_chicken_claw"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。面对“证明点关于动直线的对称点在定直线上”的竞赛几何题，既可以“逆向构造候选对称点”（如利用角平分线外接圆交点 \\(T\\) 锁定等距性，再靠四点共圆证共线），也可以“把对称性转化为底边投影坐标的恒等关系”并通过线性参数化只验端点，两条思路都能将动态问题化繁为简。"
+  },
+  "egmo-2021-day2-English-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_double_count",
+      "c_turan_hall"
+    ],
+    "study_note": "EGMO 真题（三角形计数、极值、点集、组合几何）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2021-day2-English-questions-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_lte",
+      "c_qr"
+    ],
+    "study_note": "EGMO 真题（取整函数、完全平方数、数论、约数和）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2022-day1-English-questions-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：对称与轮换、辅助线与几何变换。证明三点共线时，先识别其中两点的几何角色（如本题中“垂心 \\(H\\) + 等腰条件”将 \\(SH\\) 识别为 \\(\\triangle SBC\\) 的角平分线），再把第三点（外心 \\(T\\)）纳入共圆或位似变换（如参考解法三过 \\(A\\) 作 \\(BC\\) 平行线构造以 \\(S\\) 为中心的位似）的框架中，往往能一举打通“三心”之间的联系。"
+  },
+  "egmo-2022-day1-English-questions-q2": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N6",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe"
+    ],
+    "study_note": "重点训练方法：反证与分类讨论、极端原理、构造与反例。面对同时含乘性方程与加性限制的数论函数方程，应先借助 \\(f(1)=1\\) 和完全乘性将问题归约到素数集 \\(S=\\{p\\mid f(p)>1\\}\\)；再围绕“\\(n^2-1=(n-1)(n+1)\\)”或“最小素数带余除法”构造加乘耦合，结合极端原理与中国剩余定理即可高效击破。"
+  },
+  "egmo-2022-day1-English-questions-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root",
+      "c_qr"
+    ],
+    "study_note": "重点训练方法：不变量与单调量、放缩与估值、归纳与递推。处理含线性递减系数的和式（如 \\(\\sum (n+1-i)a_i\\)）时，先通过“二阶差分”消去变系数；而面对“证明数列最终恒为常数”的极值或取整递推问题，常可通过寻找一个取正整数值的单调不增（或有界单调）差分不变量来迫使数列进入稳态。"
+  },
+  "egmo-2022-day2-English-questions-q4": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：变量代换与重参数化、归纳与递推、反证与分类讨论。当递推式表面涉及 \\(a_{k-1},a_k,a_{k+1}\\) 但初始条件只限定了相邻两项的组合（如 \\(a_0+a_1\\)）时，应敏锐尝试以该组合作为新变量（如邻项和 \\(b_k=a_k+a_{k+1}\\)）进行降阶；同时对形如 \\(xy=x-y\\) 的双线性关系，注意 \\(x+1=0\\) 或取倒数裂项 \\(\\frac{1}{y}-\\frac{1}{x}=1\\) 的技巧与分母非零检验。"
+  },
+  "egmo-2022-day2-English-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_double_count",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：对称与轮换、奇偶与同余、归纳与递推。在研究计数问题的奇偶性（模 \\(2\\) 余数）时，构造恰当的几何对合（反射、旋转）消去非对称方案、仅保留高对称不动点，往往能绕开复杂的递推与公式；尤其当对称轴穿过一整行方格中心时，会强制骨牌沿轴排列，从而实现二进制位级的精准降阶。"
+  },
+  "egmo-2022-day2-English-questions-q6": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis",
+      "c_harmonic"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、反证与分类讨论、对称与轮换。遇到“\\(A\\) 与四点共圆 \\(\\iff B\\) 与这四点共圆”的几何等价题时，既可以从圆幂与根轴出发（将四点圆 \\(\\omega\\) 与已知圆 \\(\\Omega\\) 的根轴联系到 \\(A,B\\) 的极线或反演关系），也可以在更一般层面思考这六个点是否恒共二次曲线（如五次帕斯卡定理）。此外，凡涉及对边交点的完全四边形证明，务必先对“对边平行”的退化情形做好分类讨论。"
+  },
+  "egmo-2023-day1-ChineseSimplified-questions-q1": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：极端原理、放缩与估值。当循环数列上的代数式带有“反向单调”趋势而题目却给出“同序”条件时，用极端原理盯住全局最大、最小项（或在取等基准值 \\(2\\) 处用均值/切比雪夫不等式做全局上下界夹逼），往往能跳过繁琐的递推而直击本质。"
+  },
+  "egmo-2023-day1-ChineseSimplified-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。遇到“外接圆直径 + 双切线 + 证明垂心在切点连线上”的问题时，可先通过对称性猜测垂心正是切点弦的中点，再利用等腰三角形垂线与直径直角构造共斜边四点共圆，即可用极简倒角一举打通。"
+  },
+  "egmo-2023-day1-ChineseSimplified-questions-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_double_count",
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：构造与反例、对称与轮换、反证与分类讨论。当“至少 \\(2^{k-1}\\) 个长度为 \\(k\\) 的二元串”作为阈值出现时，往往暗示着按“逐位取反”把空间对半配对并使用抽屉原理；而在二维行列共约束的构造中，通过“指标一致性（对称定义 \\(M_{i,j}\\)）”可以让行集合与列集合自动重合，极大减少所需字符种数。"
+  },
+  "egmo-2023-day2-ChineseSimplified-questions-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：构造与反例、不变量与单调量、反证与分类讨论。在圆周或直线上的运动控制极值问题中，证明上界“可行”往往依靠寻找局部安全裕度不变量（剪开圆周看半周长），而否定更大的界则常通过“相邻步长之和封死同向退路、相邻步长之差制造单调净漂移”的周期交替序列来实现。"
+  },
+  "egmo-2023-day2-ChineseSimplified-questions-q5": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、不变量与单调量。面对“带余除法构造的整数迭代序列”问题，先从结论中的模数（如 \\(s^2 - 1\\)）入手寻找一次或两次迭代的同余不变量，再找出使数值严格下降的阈值（如 \\(k \\ge s^2\\)），通过“有限步落入有界区间 + 模意义下唯一确定”的组合拳即可一举攻克。"
+  },
+  "egmo-2023-day2-ChineseSimplified-questions-q6": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_chicken_claw",
+      "c_radical_axis",
+      "c_harmonic"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、对称与轮换。遇到在弧中点处与外接圆相切的圆组时，首先考虑用“位似（阿基米德引理）”或“外接圆切线交点作根心”来锁定切点与根轴，同时牢记弧中点三角形 \\(\\triangle S_aS_bS_c\\) 中“内心 \\(I\\) 即垂心”与“筝形 \\(AS_bIS_c\\)”这两大核心对称结构。"
+  },
+  "egmo-2024-day1-ChineseSimplified-questions-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [
+      "number_theory_core"
+    ],
+    "subtopic": "C1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "重点训练方法：不变量与单调量、构造与反例、归纳与递推。面对“数字生成/操作可达性”问题，先用小例子证伪看似自然的不变量（如公因数），再结合对称性破缺（全负无正根但全正可有负根）确定真实边界，并集中力量构造包含单位元 \\(\\pm 1\\) 的有限基准集合。"
+  },
+  "egmo-2024-day1-ChineseSimplified-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis",
+      "c_inversion",
+      "c_ceva_trig"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换、不变量与单调量。当几何题出现“圆上动点受等角约束、结论却与动点无关”时，应先怀疑交点或某圆幂为不变量；以切点为中心作反演能同时把相切圆化为平行线、把圆上等角转化为线间对称性，是挖掘这类隐含定点的强力工具。"
+  },
+  "egmo-2024-day1-ChineseSimplified-questions-q3": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N6",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_lte",
+      "c_order"
+    ],
+    "study_note": "重点训练方法：反证与分类讨论、奇偶与同余、放缩与估值。处理“对任意因子 \\(d\\mid n\\) 均成立”的数论整除条件时，先取极值因子（如 \\(n/p\\) 与最小素因子）做大小放缩以锁定素因数分解的“形状”，再把有限个独立因子条件联立为同余与不定方程并结合素数不可约性求解，是解决高阶数论结构题的经典套路。"
+  },
+  "egmo-2024-day2-ChineseSimplified-questions-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "EGMO 真题（差集、整数数列、极值、组合）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2024-day2-ChineseSimplified-questions-q5": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N6",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe",
+      "c_lte"
+    ],
+    "study_note": "EGMO 真题（函数方程、数论、最大公因数、约数个数）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2024-day2-ChineseSimplified-questions-q6": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [],
+    "study_note": "EGMO 真题（代数、函数值、多项式、次数）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2025-day1-ChineseSimplified-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [
+      "c_order",
+      "c_crt"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、反证与分类讨论、构造与反例。面对涉及既约剩余系（互素整数序列）的问题，先用奇偶性与前几项迅速收紧必要条件，再利用中国剩余定理将“相邻跳过若干非互素数”与“和与全体素因子互素”合并进同一组同余方程，是极其强力的构造武器。"
+  },
+  "egmo-2025-day1-ChineseSimplified-questions-q2": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "EGMO 真题（数列、无穷构造、算术平均数、组合）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2025-day1-ChineseSimplified-questions-q3": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "EGMO 真题（中点、共圆、垂心、平面几何）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2025-day2-ChineseSimplified-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L2",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_chicken_claw"
+    ],
+    "study_note": "EGMO 真题（共圆、内心、平行四边形、平面几何）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2025-day2-ChineseSimplified-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "EGMO 真题（动力过程、极值、棋盘、组合）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2025-day2-ChineseSimplified-questions-q6": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_turan_hall"
+    ],
+    "study_note": "EGMO 真题（不等式、双随机矩阵、极值、组合）：非常适合作为加试向 CMO 过渡的专题训练题，注意构型完整与严密论证。"
+  },
+  "egmo-2026-day1-ChineseSimplified-questions-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L2",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "重点训练方法：构造与反例、奇偶与同余、反证与分类讨论。面对二维网格上的矩形奇偶问题，一方面要警惕“多个元素抵消奇偶”的最坏构造（如中心 \\(2\\times 2\\) 块），另一方面要熟练运用“对称归约 + 四个前缀矩形算两次”的二维差分技巧，将大面积区域的全局奇偶性转化为单格颜色信息。"
+  },
+  "egmo-2026-day1-ChineseSimplified-questions-q2": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N6",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、归纳与递推、极端原理。面对迭代操作的最值问题，既要善于利用单调性与公倍数构造“封闭上界”来证明有界性，也要善于用极端原理把最大可达值的局部不可增性转化为同余不等式，并通过倍增除数（如 \\(2^k\\) 或 \\(2^k A\\)）或邻项乘积（\\(i(i+1)\\)）逐步锁死余数。"
+  },
+  "egmo-2026-day1-ChineseSimplified-questions-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A4",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_cauchy_fe"
+    ],
+    "study_note": "重点训练方法：变量代换与重参数化、反证与分类讨论、算子与线性化。面对含“外层 \\(f\\) 套内层平方，且右边仅与 \\(x+y\\) 有关”的函数方程，关键思路是利用零点集 \\(f^{-1}(0)\\) 制造 \\(g(t)=tf(t)\\) 的周期性来攻克 \\(f(0)=0\\) 与单射性，脱去外层后用变元替换排除点态负号分支得到加性，最后再回到二次非线性条件消除病态柯西解。"
+  },
+  "egmo-2026-day2-ChineseSimplified-questions-q4": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L2",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_char_root"
+    ],
+    "study_note": "重点训练方法：不变量与单调量、放缩与估值、归纳与递推。面对树形分裂递推 \\(a_n = a_{2n} + a_{2n+1}\\) 与单调性结合的数列问题，核心思维是寻找保持总和不变的“前锋区间” \\(\\sum_{k=n}^{2n-1} a_k = a_1\\)（或通过裂项相消实现局部-整体转化），再利用单调性夹逼出关键项的倍增衰减比例 \\(a_{2n} \\ge \\frac{1}{2}a_n\\)。"
+  },
+  "egmo-2026-day2-ChineseSimplified-questions-q5": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_radical_axis",
+      "c_harmonic"
+    ],
+    "study_note": "重点训练方法：辅助线与几何变换。面对含中点、切线与“过外心作垂线交外接圆”的竞赛几何题时，一方面可通过构造辅助交点（如 \\(AC \\cap (ABK)\\)）挖掘隐含的平行四边形与共线点，另一方面要善于引入垂足或以中点为圆心的直径圆，将圆心垂线与“直线垂直直径”转化为四点共圆或根轴问题。"
+  },
+  "egmo-2026-day2-ChineseSimplified-questions-q6": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_order",
+      "c_double_count"
+    ],
+    "study_note": "重点训练方法：奇偶与同余、放缩与估值、概率方法与算两次。遇到形如 \\((p-1)\\sum c_i \\ge k^2\\) 且伴随素数不整除条件的问题时，往往可通过“构造双射/算两次”将复杂计数转化为两个因子模 \\(p\\) 同余的有序对计数，再用剩余类分组与柯西不等式给出下界。"
+  },
+  "imo-2020-main-questions-q1": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_ceva_trig"
+    ],
+    "study_note": "IMO 国际奥数真题（共点、垂直平分线、平面几何、角平分线）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2020-main-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_order"
+    ],
+    "study_note": "IMO 国际奥数真题（不等式、代数、指数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2020-main-questions-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（构造、染色、等和分组、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2020-main-questions-q4": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（有向图、极值、组合、路径）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2020-main-questions-q5": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（数论、整数约束、算术平均与几何平均）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2020-main-questions-q6": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（极值、点集分隔、组合几何、距离）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q1": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_qr"
+    ],
+    "study_note": "IMO 国际奥数真题（二染色、完全平方数、组合数论）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "IMO 国际奥数真题（不等式、代数、双重求和、绝对值）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q3": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_ceva_trig"
+    ],
+    "study_note": "IMO 国际奥数真题（共点、外心、平面几何、角平分线）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_transform"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（共圆、切四边形、平面几何、长度等式）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（不变量、交换操作、圆排列、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2021-main-questions-q6": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（下界、子集和、组合数论、集合大小）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（不变量、操作过程、有限状态、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q2": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_cauchy_fe"
+    ],
+    "study_note": "IMO 国际奥数真题（代数、函数不等式、唯一性）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q3": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "combinatorics_core"
+    ],
+    "subtopic": "X1",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "IMO 国际奥数真题（唯一性、圆排列、数论、素数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（五边形、共圆、平面几何）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q5": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_lte",
+      "c_order"
+    ],
+    "study_note": "IMO 国际奥数真题（丢番图方程、数论、素数、阶乘）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2022-main-questions-q6": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_double_count",
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（极值、组合、网格、路径计数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_mod"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（分类、因数、数论、整除）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_transform"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（切线、圆、平面几何、角平分线）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q3": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root"
+    ],
+    "study_note": "IMO 国际奥数真题（代数、多项式、整数、递推数列）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q4": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_ineq"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "IMO 国际奥数真题（不等式、代数、整数约束）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C3",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（极值、构造、组合、路径）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2023-main-questions-q6": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [
+      "c_ceva_trig"
+    ],
+    "study_note": "IMO 国际奥数真题（共圆、共点、平面几何、等边三角形）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（取整函数、数论、整除）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q2": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [
+      "c_order"
+    ],
+    "study_note": "IMO 国际奥数真题（同余、指数、数论、最大公因数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_char_root"
+    ],
+    "study_note": "IMO 国际奥数真题（最终周期、组合、递推数列）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_transform"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（内切圆、平面几何、角度关系）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（博弈、搜索策略、组合、网格）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2024-main-questions-q6": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A4",
+    "tier": "L4",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe"
+    ],
+    "study_note": "IMO 国际奥数真题（代数、函数方程、有理数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q1": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（构造、格点、直线覆盖、组合几何）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（切线、圆、外心与垂心、平面几何）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q3": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "number_theory_core",
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "X2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_div",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_cauchy_fe"
+    ],
+    "study_note": "IMO 国际奥数真题（函数方程、数论、整除、最优常数）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q4": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_mod",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root"
+    ],
+    "study_note": "IMO 国际奥数真题（因数、数论、递推数列）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q5": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L3",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_titu"
+    ],
+    "study_note": "IMO 国际奥数真题（不等式、博弈、策略、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2025-main-questions-q6": {
+    "primary_topic": "cross_synthesis",
+    "secondary_topics": [
+      "combinatorics_core"
+    ],
+    "subtopic": "X3",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_ext"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（极值、构造、矩形覆盖、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q1": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [],
+    "subtopic": "N6",
+    "tier": "L3",
+    "archetypes": [
+      "arch_nt_div"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（不变量、数论、最大公因数与最小公倍数、终止性）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q2": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [],
+    "subtopic": "G2",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（圆、外心、平面几何、角度关系）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q3": {
+    "primary_topic": "combinatorics_core",
+    "secondary_topics": [],
+    "subtopic": "C5",
+    "tier": "L4",
+    "archetypes": [
+      "arch_comb_inv"
+    ],
+    "conclusions": [
+      "c_turan_hall"
+    ],
+    "study_note": "IMO 国际奥数真题（区间分割、博弈、极值、组合）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q4": {
+    "primary_topic": "plane_geometry",
+    "secondary_topics": [
+      "cross_synthesis"
+    ],
+    "subtopic": "G1",
+    "tier": "L3",
+    "archetypes": [
+      "arch_geo_circle"
+    ],
+    "conclusions": [],
+    "study_note": "IMO 国际奥数真题（博弈、平面几何、构造）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q5": {
+    "primary_topic": "algebra_ineq_fe",
+    "secondary_topics": [],
+    "subtopic": "A4",
+    "tier": "L3",
+    "archetypes": [
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_titu",
+      "c_cauchy_fe"
+    ],
+    "study_note": "IMO 国际奥数真题（代数、函数不等式、函数方程）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  },
+  "imo-2026-main-questions-q6": {
+    "primary_topic": "number_theory_core",
+    "secondary_topics": [
+      "algebra_ineq_fe"
+    ],
+    "subtopic": "N2",
+    "tier": "L4",
+    "archetypes": [
+      "arch_nt_mod",
+      "arch_alg_fe"
+    ],
+    "conclusions": [
+      "c_char_root"
+    ],
+    "study_note": "IMO 国际奥数真题（公因数、周期性、数论、递推数列）：建议先独立试探 30–45 分钟并写下部分引理，重点体会深层结构翻译。"
+  }
+}

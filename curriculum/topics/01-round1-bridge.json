@@ -1,0 +1,220 @@
+{
+  "id": "round1_bridge",
+  "order": 1,
+  "code": "TOPIC 01",
+  "title": "联赛一试提速与高考→竞赛过渡",
+  "subtitle": "从“常规通解慢算”升级为“几何直觉 + 二级结论 + 严格边界检验”",
+  "tagline": "稳住一试 80 分钟节奏（8 填空 + 3 大题）是冲击省一与决赛入场券的底盘。",
+  "gaokao_gap_bridge": "你的高考数学基础（解析几何、三角、向量、导数与立体几何）在一试中已经覆盖了约 75% 的知识面；真正的 gap 在于**速度与结构化视野**：一试解析几何如果仍用硬联立韦达定理，往往一道题耗尽 25 分钟；三角与不等式如果不懂复数单位根与 Cauchy/权方和，容易陷入繁琐展开。本专题把高考熟悉的板块升级为高速竞赛骨架。",
+  "recommended_conclusions": [
+    "c_polar_conic",
+    "c_affine_transform",
+    "c_triangle_centers_vec",
+    "c_char_root"
+  ],
+  "recommended_lab_ids": [
+    "lab_tangent"
+  ],
+  "syllabus_matrix": [
+    {
+      "code": "R1",
+      "name": "集合、函数迭代、取整与复数几何",
+      "gaokao_baseline": "集合运算、函数单调奇偶性、复数四则运算与模长。",
+      "chsmo_standard": "函数迭代与周期轨道、高斯取整 \\(\\lfloor x \\rfloor\\) 与小数部分 \\(\\{x\\}\\) 方程、复数单位根 \\(\\omega^n=1\\) 与旋转矢量。",
+      "cmo_frontier": "函数不动点与取整极限区间、复系数多项式模长估值。",
+      "key_methods": "数轴区间分段讨论（\\(x = n + \\{x\\}\\)）、复数模长平方化 \\(|z|^2 = z\\bar{z}\\)、对称/周期构造。",
+      "common_blindspots": "处理取整不等式 \\(\\lfloor f(x) \\rfloor = k\\) 忘记写成等价双边不等式 \\(k \\le f(x) < k+1\\)；复数方程两边直接实部化却漏验证虚部条件。"
+    },
+    {
+      "code": "R2",
+      "name": "解析几何高速破题（极点极线与仿射降维）",
+      "gaokao_baseline": "设直线方程联立圆锥曲线、韦达定理、弦长与面积公式。",
+      "chsmo_standard": "极点极线定点预判、仿射压缩（椭圆变圆）、齐次化求斜率和积、抛物线阿基米德三角形与共焦圆锥曲线性质。",
+      "cmo_frontier": "解析构型与射影不变性互证、二次曲线束。",
+      "key_methods": "点差法、齐次联立 \\(Ax^2+Bxy+Cy^2=0\\)、极线秒判切点弦 + 规范过程补写。",
+      "common_blindspots": "只记“斜率积为 \\(-b^2/a^2\\)”却忘记验证点是否在椭圆上或直线是否过原点；仿射变换后误用垂直或角度条件。"
+    },
+    {
+      "code": "R3",
+      "name": "平面向量、三角恒等与解三角形进阶",
+      "gaokao_baseline": "正余弦定理、数量积坐标运算、和差倍半角公式。",
+      "chsmo_standard": "三角形五心向量式（奔驰定理）、极化恒等式 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac{1}{4}|AB|^2\\)、高次三角和积互化与单位根求三角和。",
+      "cmo_frontier": "三角不等式（如约当不等式、Jensen 凸性放缩）与复平面结合。",
+      "key_methods": "极化恒等式配中点、复数 \\(e^{i\\theta}\\) 计算多倍角求和、角格点三角算边。",
+      "common_blindspots": "三角反求角时忽略多解（钝角/锐角取舍）；利用向量共线定理忽略三点是否真正共线或分母为零。"
+    },
+    {
+      "code": "R4",
+      "name": "立体几何截面、空间向量与多球相切",
+      "gaokao_baseline": "线面垂直平行判定、空间角计算与常规外接球半径。",
+      "chsmo_standard": "多球互相外切/内切（正四面体与长方体配球模型）、截面最值、空间折线展开成平面与三面角余弦定理。",
+      "cmo_frontier": "空间点集计数、四面体体积与向量混合积极值。",
+      "key_methods": "化三维为特征截面二维圆、球心坐标化距离方程、展开法化折线为直线段。",
+      "common_blindspots": "计算四面体棱切球/外接球时将“投影圆心”误认为“三维球心”；忽略截面多边形的边界顶点约束。"
+    },
+    {
+      "code": "R5",
+      "name": "一试解答题压轴：数列递推与概率计数综合",
+      "gaokao_baseline": "等差等比通项、错位相减、古典概型与独立重复试验。",
+      "chsmo_standard": "分式线性递推（不动点法）、递推与单调有界夹逼、马尔可夫状态转移（随机游走概率递推）、容斥与一一对应计数。",
+      "cmo_frontier": "渐近估计与复杂递归极限（无缝衔接 CMO P1 / 联赛加试）。",
+      "key_methods": "不动点线性化、首步分析法列概率转移方程、二项式系数对称组合意义。",
+      "common_blindspots": "概率转移忘记写终止吸收集边界；分式递推未先证明分母永不为零而直接取倒数。"
+    }
+  ],
+  "core_models": [
+    {
+      "name": "椭圆极线预判 + 齐次化规范作答模型",
+      "tier": "L1 · 一试筑基",
+      "prototype": "过定点（或定直线上动点）作圆锥曲线的两条切线或两割线，求切点弦过定点、斜率定值或面积最值。",
+      "key_ideas": [
+        "草稿纸先用极线方程 \\(\\frac{x_0 x}{a^2}+\\frac{y_0 y}{b^2}=1\\) 10 秒锁定结论；若只求面积/定比则尝试仿射压缩。",
+        "解答卷面采用“设而不求 + 齐次化坐标平移”（把定点移到原点后用 \\(k_1,k_2\\) 二次方程）实现零失误满分书写。"
+      ],
+      "evolution_from_gaokao": "从高考“硬算 \\(\\Delta > 0\\) + 长串韦达代入”升级为“几何/极线先知答案 + 齐次化三行代换出结果”。",
+      "sample_problem_ids": [
+        "chsmo-2020-B-round1-combined-q2",
+        "chsmo-2024-images-0736d4193f-combined-q7",
+        "chsmo-2025-scoped-A-round1-questions-q3",
+        "chsmo-2026-scoped-A-round1-questions-q5"
+      ]
+    },
+    {
+      "name": "向量极化恒等式与复数模长旋转模型",
+      "tier": "L1 · 一试筑基",
+      "prototype": "平面几何背景下动点数量积范围、或者复数方程 \\(|z-a|=r\\) 与高次幂模长最值。",
+      "key_ideas": [
+        "数量积见到固定两顶点 \\(A,B\\) 与动点 \\(P\\)，立刻取 \\(AB\\) 中点 \\(M\\) 化为 \\(|PM|^2 - \\frac{1}{4}|AB|^2\\)。",
+        "复数模长或单位根问题优先设 \\(z = r(\\cos\\theta + i\\sin\\theta)\\) 或利用 \\(|z|^2 = z\\bar{z}\\) 消去共轭。"
+      ],
+      "evolution_from_gaokao": "把向量数量积从“盲目建立直角坐标系”还原为中线长度极值，速度提升 3 倍以上。",
+      "sample_problem_ids": [
+        "chsmo-2025-scoped-A-round1-questions-q5",
+        "chsmo-2025-scoped-A-round1-questions-q7",
+        "chsmo-2026-scoped-A-round1-questions-q1",
+        "chsmo-2026-scoped-A-round1-questions-q6"
+      ]
+    },
+    {
+      "name": "一试压轴：取整最值、三角不等式与离散概率链",
+      "tier": "L2 · 过渡必备",
+      "prototype": "一试第 7–11 题常考“三角/数列结合取整”、“立体几何多球相切最值”或“步进概率递推”。",
+      "key_ideas": [
+        "取整方程拆成 \\(x = \\lfloor x \\rfloor + \\{x\\}\\) 或夹逼不等式，避免盲目代入离散特例。",
+        "三角不等式压轴常用局部凹凸性或约当不等式 \\(\\frac{2}{\\pi}x \\le \\sin x \\le x\\)（\\(x\\in[0,\\pi/2]\\)）。"
+      ],
+      "evolution_from_gaokao": "将高中的连续单变量导数题改造成含离散参数（取整/素数/概率步数）的混合最值问题。",
+      "sample_problem_ids": [
+        "chsmo-2024-images-19e252a311-combined-q4",
+        "chsmo-2025-scoped-A-round1-questions-q10",
+        "chsmo-2025-scoped-A-round1-questions-q11",
+        "chsmo-2026-scoped-A-round1-questions-q7",
+        "chsmo-2026-scoped-A-round1-questions-q10"
+      ]
+    }
+  ],
+  "virtual_guides": [
+    {
+      "id": "vg_r1_1",
+      "title": "虚拟微例题 1A：仿射压缩 vs 垂直红线（解析几何提速检验）",
+      "target_gap": "区分仿射变换何时能秒杀、何时会因“垂直”条件而失效",
+      "difficulty": "L1 · 一试填空",
+      "statement": "已知椭圆 \\(E: \\frac{x^2}{16} + \\frac{y^2}{9} = 1\\)。（1）求 \\(E\\) 的内接三角形面积的最大值；（2）若 \\(A, B\\) 是 \\(E\\) 上两点且 \\(OA \\perp OB\\)（\\(O\\) 为原点），求 \\(\\frac{1}{|OA|^2} + \\frac{1}{|OB|^2}\\) 的定值。判断哪一问可以直接使用仿射变换 \\(x'=x/4, y'=y/3\\)？",
+      "hints": [
+        "检查几何量在拉伸变换 \\((x,y) \\mapsto (x/4, y/3)\\) 下是否保持：面积只差常数因子，而垂直角度会改变吗？",
+        "第（1）问只涉及面积比例与共线，直接仿射压缩成单位圆内接正三角形即可；第（2）问涉及 \\(OA \\perp OB\\)，压缩后不再垂直！",
+        "第（2）问如何 10 秒出答案？改用极坐标参数 \\(A(r_1\\cos\\theta, r_1\\sin\\theta)\\)，\\(B\\) 取角 \\(\\theta + \\pi/2\\)，代入椭圆方程相加！"
+      ],
+      "solution_steps": [
+        {
+          "step": "辨别变换不变量",
+          "motivation": "避免在考场误用二级结论",
+          "detail": "仿射变换保持面积比（\\(S = ab S' = 12 S'\\)），因此第（1）问可直接压缩为半径 1 的圆：单位圆内接三角形最大面积为正三角形 \\(\\frac{3\\sqrt{3}}{4}\\)，还原得 \\(12 \\times \\frac{3\\sqrt{3}}{4} = 9\\sqrt{3}\\)。"
+        },
+        {
+          "step": "第（2）问识别垂直失效并切换极坐标",
+          "motivation": "保护角度与距离平方倒数",
+          "detail": "因仿射变换破坏垂直，第（2）问设 \\(A\\) 极角为 \\(\\theta\\)，由 \\(OA \\perp OB\\) 知 \\(B\\) 极角为 \\(\\theta + \\frac{\\pi}{2}\\)。代入椭圆方程：\\(\\frac{1}{r_1^2} = \\frac{\\cos^2\\theta}{16} + \\frac{\\sin^2\\theta}{9}\\)，\\(\\frac{1}{r_2^2} = \\frac{\\sin^2\\theta}{16} + \\frac{\\cos^2\\theta}{9}\\)。"
+        },
+        {
+          "step": "两式相加消角",
+          "motivation": "利用 \\(\\sin^2\\theta+\\cos^2\\theta=1\\)",
+          "detail": "\\(\\frac{1}{|OA|^2}+\\frac{1}{|OB|^2} = \\frac{1}{16}+\\frac{1}{9} = \\frac{25}{144}\\)。"
+        }
+      ],
+      "takeaway": "面积/中点/平行看仿射；垂直/距离平方倒数看极坐标或斜率乘积。",
+      "next_real_problem_ids": [
+        "chsmo-2025-scoped-A-round1-questions-q3",
+        "chsmo-2026-scoped-A-round1-questions-q5"
+      ]
+    },
+    {
+      "id": "vg_r1_2",
+      "title": "虚拟微例题 1B：极化恒等式秒杀动点数量积最值",
+      "target_gap": "把向量代数题还原为几何距离，摆脱冗余建系",
+      "difficulty": "L1 · 一试填空",
+      "statement": "在 \\(\\triangle ABC\\) 中，\\(AB = 4\\)，且点 \\(P\\) 是 \\(\\triangle ABC\\) 外接圆（半径为 \\(3\\)）上的动点。若 \\(AB\\) 中点 \\(M\\) 满足外心 \\(O\\) 到 \\(AB\\) 距离为 \\(\\sqrt{5}\\)，求 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\) 的最大值与最小值。",
+      "hints": [
+        "高考常见做法是建系设 \\(P(3\\cos\\theta, 3\\sin\\theta)\\)，其实完全不需要坐标！",
+        "写出极化恒等式：\\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB} = (\\overrightarrow{PM}+\\overrightarrow{MA})\\cdot(\\overrightarrow{PM}-\\overrightarrow{MA}) = |PM|^2 - |MA|^2\\)。",
+        "动点 \\(P\\) 在圆 \\(\\odot(O, 3)\\) 上运动，\\(|PM|\\) 的最值只取决于圆心距 \\(|OM|\\) 与半径 \\(3\\)！"
+      ],
+      "solution_steps": [
+        {
+          "step": "应用极化恒等式转化动点",
+          "motivation": "消去双动向量点积，只留单个距离 \\(|PM|\\)",
+          "detail": "因 \\(M\\) 为 \\(AB\\) 中点且 \\(|MA|=2\\)，故 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB} = |PM|^2 - 4\\)。"
+        },
+        {
+          "step": "利用圆的几何界定 \\(|PM|\\) 范围",
+          "motivation": "圆外/内一点到圆周动点的极值",
+          "detail": "已知 \\(|OM|=\\sqrt{5} < 3\\)，所以 \\(M\\) 在圆内，\\(3 - \\sqrt{5} \\le |PM| \\le 3 + \\sqrt{5}\\)。"
+        },
+        {
+          "step": "回代求最值",
+          "motivation": "验证等号在直线 \\(OM\\) 与圆交点处取到",
+          "detail": "最小值为 \\((3-\\sqrt{5})^2 - 4 = 10 - 6\\sqrt{5}\\)，最大值为 \\((3+\\sqrt{5})^2 - 4 = 10 + 6\\sqrt{5}\\)。"
+        }
+      ],
+      "takeaway": "看到共起点向量数量积 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\)，先找 \\(AB\\) 中点用极化恒等式。",
+      "next_real_problem_ids": [
+        "chsmo-2025-scoped-A-round1-questions-q7",
+        "chsmo-2026-scoped-A-round1-questions-q1"
+      ]
+    },
+    {
+      "id": "vg_r1_3",
+      "title": "虚拟微例题 1C：取整函数方程的双边不等式夹逼",
+      "target_gap": "克服高中对 \\(\\lfloor x \\rfloor\\) 的陌生感，用等价不等式代替枚举猜解",
+      "difficulty": "L2 · 一试压轴",
+      "statement": "求所有正实数 \\(x\\) 满足方程 \\(x \\lfloor x \\rfloor = 2x + 7\\)。",
+      "hints": [
+        "设 \\(n = \\lfloor x \\rfloor\\)（正整数），则 \\(x\\) 满足 \\(n \\le x < n+1\\)，且由原方程可将 \\(x\\) 用 \\(n\\) 表示出来。",
+        "解出 \\(x = \\frac{7}{n-2}\\)（注意先排除 \\(n=2\\) 情形！）。",
+        "把 \\(x = \\frac{7}{n-2}\\) 代回核心夹逼区间 \\(n \\le \\frac{7}{n-2} < n+1\\)，瞬间锁定整数 \\(n\\) 的范围。"
+      ],
+      "solution_steps": [
+        {
+          "step": "设整部并检验分母非零",
+          "motivation": "把连续与离散耦合方程分离出整数未知数 \\(n\\)",
+          "detail": "令 \\(n = \\lfloor x \\rfloor \\in \\mathbb{N}^*\\)，则 \\((n-2)x = 7\\)。显然 \\(n \\neq 2\\)（否则 \\(0=7\\) 矛盾），且 \\(x > 0 \\implies n \\ge 3\\)，\\(x = \\frac{7}{n-2}\\)。"
+        },
+        {
+          "step": "代入取整定义区间 \\(n \\le x < n+1\\)",
+          "motivation": "利用单调性瞬间过滤有限个整数",
+          "detail": "需满足 \\(n \\le \\frac{7}{n-2} < n+1\\)。左边 \\(n(n-2) \\le 7 \\implies n^2-2n-7 \\le 0 \\implies n \\le 3\\)（因 \\(4\\times 2=8 > 7\\)）。"
+        },
+        {
+          "step": "逐一验证剩余候选整数",
+          "motivation": "确保不漏不增",
+          "detail": "仅需检验 \\(n=3\\)：此时 \\(x = \\frac{7}{3-2} = 7\\)，但 \\(\\lfloor 7 \\rfloor = 7 \\neq 3\\) 矛盾！故该方程**无正实数解**。（若题目右端为 \\(2x+3\\)，则 \\(n=3 \\Rightarrow x=3\\) 恰为唯一解！）"
+        }
+      ],
+      "takeaway": "取整问题千万别硬凑小数，记住“设 \\(n=\\lfloor x\\rfloor\\) + 回代 \\(n \\le x < n+1\\)”两步必封口。",
+      "next_real_problem_ids": [
+        "chsmo-2026-scoped-A-round1-questions-q7",
+        "chsmo-2024-images-7bc04952c9-combined-q1"
+      ]
+    }
+  ]
+}

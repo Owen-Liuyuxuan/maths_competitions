@@ -45,5 +45,21 @@ if (fs.existsSync(teachingDir)) {
   }
 }
 
-console.log(JSON.stringify({questions, teachingQuestions, formulas, errors}, null, 2));
+const curriculumDir = path.join(root, 'curriculum');
+let curriculumItems = 0;
+if (fs.existsSync(curriculumDir)) {
+  const walkJsonFiles = dir => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkJsonFiles(full);
+      else if (entry.name.endsWith('.json')) {
+        curriculumItems++;
+        walkStrings(path.relative(root, full), JSON.parse(fs.readFileSync(full, 'utf8')));
+      }
+    }
+  };
+  walkJsonFiles(curriculumDir);
+}
+
+console.log(JSON.stringify({questions, teachingQuestions, curriculumItems, formulas, errors}, null, 2));
 process.exitCode = errors.length ? 1 : 0;

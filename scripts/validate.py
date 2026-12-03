@@ -71,12 +71,19 @@ def main():
                     check((ROOT/s['image']).is_file(),'Missing crop: '+s['image'])
     public=ROOT/'dist/public'
     if public.exists():
-        check({p.name for p in public.iterdir()}=={'index.html','app.css','app.js','data.js','vendor'},'Unexpected public files')
+        allowed = {'index.html','app.css','app.js','data.js','vendor'}
+        if (public/'study.html').exists():
+            allowed.update({'study.html','study.css','study.js','study-data.js'})
+        check({p.name for p in public.iterdir()}==allowed,'Unexpected public files')
         data=json.loads((public/'data.js').read_text().removeprefix('window.MATH_ATLAS = ').rstrip(';\n'))
         for q in data['questions']:
             check(not any(k in q for k in ('text','body_zh','solution','segments','source_sha256','teaching')),'Content leaked to public index')
         for r in data['resources']:
             check('local_path' not in r,'Local file leaked to public index')
+        if (public/'study-data.js').exists():
+            sdata=json.loads((public/'study-data.js').read_text().removeprefix('window.MATH_STUDY = ').rstrip(';\n'))
+            for q in sdata.get('problems', []):
+                check(not any(k in q for k in ('text','body_zh','solution','segments','source_sha256','teaching','local_path')),'Content leaked to public study index')
     summary=dict(resources=len(resources),downloaded=sum(r['status']=='downloaded' for r in resources),questions=len(questions),
         paired=sum(bool(q.get('solution') or q.get('has_solution')) for q in questions),teaching=len(teaching_map),errors=errors,mode='metadata' if args.metadata_only else 'full')
     print(json.dumps(summary,ensure_ascii=False,indent=2))

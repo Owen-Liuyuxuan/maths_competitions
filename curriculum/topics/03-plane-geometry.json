@@ -1,0 +1,190 @@
+{
+  "id": "plane_geometry",
+  "order": 3,
+  "code": "TOPIC 03",
+  "title": "平面几何综合法与变换体系",
+  "subtitle": "告别“建系算爆炸”：建立倒角、圆幂根轴、鸡爪、反演与调和构型直觉",
+  "tagline": "联赛加试第 1 题固定为 40 分平面几何；看穿标准构型往往只需 5–10 分钟即可定胜负。",
+  "gaokao_gap_bridge": "高考以解析几何和向量坐标为主，初中所学的圆与全等相似已经淡化且缺乏更高层次的组合工具（如根轴、鸡爪定理、反演、调和射影）。好消息是：平面几何竞赛高度“构型化”，掌握这 5 组核心模块后，大多数加试第 1 题和 CMO 第 1 题都会显露出熟悉的骨架。",
+  "recommended_conclusions": [
+    "c_chicken_claw",
+    "c_radical_axis",
+    "c_inversion",
+    "c_harmonic",
+    "c_ceva_trig"
+  ],
+  "recommended_lab_ids": [
+    "lab_geo"
+  ],
+  "syllabus_matrix": [
+    {
+      "code": "G1",
+      "name": "四点共圆、有向角倒角与圆幂定理",
+      "gaokao_baseline": "圆周角定理、圆内接四边形对角互补、相交弦/切割线定理。",
+      "chsmo_standard": "多层嵌套倒角（Miquel 点、Simson 线、垂直平分线交点）、有向角 \\(\\measuredangle\\) 消除构型分类、圆幂正负判别。",
+      "cmo_frontier": "高阶复合圆系中的隐式等角共轭与双圆共圆转换。",
+      "key_methods": "标出所有垂直以捕捉直径圆；由同弧圆周角和外角关系逆推共圆。",
+      "common_blindspots": "在未确认锐角还是钝角、优弧还是劣弧时把普通角度 \\(\\angle\\) 直接加减（应在写关键共圆时用有向角 \\(\\measuredangle\\) 自查）。"
+    },
+    {
+      "code": "G2",
+      "name": "三角形五心构型与鸡爪定理",
+      "gaokao_baseline": "重心 2:1、外心垂心定义、内切圆切线长 \\(s-a\\)。",
+      "chsmo_standard": "鸡爪定理（\\(MB=MC=MI=MI_A\\)）、垂心关于边与中点的对称点落在外接圆上、九点圆、伪内切圆与内切圆切点（Gergonne 点）。",
+      "cmo_frontier": "A-伪内切圆切点与鸡爪弧中点连线（反演下与外接圆的对应）。",
+      "key_methods": "内心+弧中点→立即画鸡爪圆；垂心→立即补垂足共圆与中点反对称点。",
+      "common_blindspots": "混淆“过 \\(A\\) 弧中点”与“不含 \\(A\\) 弧中点”；忽略内切圆与外接圆一般不同心。"
+    },
+    {
+      "code": "G3",
+      "name": "根轴、根心与塞瓦/梅涅劳斯共点共线",
+      "gaokao_baseline": "仅极少接触梅涅劳斯或塞瓦的名字。",
+      "chsmo_standard": "用三圆根心证明三线共点；角元塞瓦定理；Desargues 定理与 Pascal 定理（六边形三组对边交点共线）。",
+      "cmo_frontier": "退化 Pascal（切线看成两点重合）处理共线与切点共点。",
+      "key_methods": "看到“垂直于连心线”或“公共弦”优先想根轴；把直线视作两个辅助圆的等幂线。",
+      "common_blindspots": "使用根心定理忘记说明三圆心不共线（排除了三条根轴平行的情况）；使用梅氏/塞瓦未注意方向符号。"
+    },
+    {
+      "code": "G4",
+      "name": "几何变换：位似、螺旋相似与反演",
+      "gaokao_baseline": "平移、旋转、轴对称及简单位似。",
+      "chsmo_standard": "两圆外切/内切点的位似中心、共顶点螺旋相似（配对相似）、以切点或交点为中心的反演与 \\(\\sqrt{bc}\\) 反演。",
+      "cmo_frontier": "复合反演（反演 + 轴对称）一步拉直内心-旁心与伪内切圆复杂构型。",
+      "key_methods": "看到两圆公切点，画过切点的割线立即用位似比；看到多圆共过一点 \\(O\\)，果断以 \\(O\\) 反演。",
+      "common_blindspots": "反演后把相切于 \\(O\\) 的两圆误画成相交直线；忘记反演中心 \\(O\\) 的像在无穷远。"
+    },
+    {
+      "code": "G5",
+      "name": "调和点列、调和四边形与极点极线",
+      "gaokao_baseline": "零基础（仅解析几何有切点弦形式）。",
+      "chsmo_standard": "完全四边形的调和分割、调和四边形对边乘积相等与类似中线（symmedian）、Brocard 定理（完全四边形三对顶点连线交点互为极点极线）。",
+      "cmo_frontier": "射影交比不变性在跨圆共线共点中的降维打击。",
+      "key_methods": "一遇切线交点配割线，马上标出调和四边形或极点极线关系。",
+      "common_blindspots": "搞反调和点列 \\((A,B;C,D)=-1\\) 中点对次序，或直接未加证明引用过深射影术语（加试建议用切线+正弦或交比简证）。"
+    }
+  ],
+  "core_models": [
+    {
+      "name": "内心-弧中点鸡爪圆 + 垂心对称构型",
+      "tier": "L2 · 联赛第一题",
+      "prototype": "含三角形外接圆、内心 \\(I\\)（或旁心）、角平分线交外接圆于 \\(M\\) 的共圆与垂直证明。",
+      "key_ideas": [
+        "第一时间标记外接圆直径 \\(MN\\) 与鸡爪圆 \\(\\odot(M, MB)\\)（经过 \\(B,I,C,I_A\\)）。",
+        "若题中还有垂心 \\(H\\)，画出 \\(H\\) 关于 \\(BC\\) 中点 \\(D\\) 的对称点恰是过 \\(A\\) 外接圆直径另一端 \\(A'\\)。"
+      ],
+      "evolution_from_gaokao": "不再停留在“内切圆半径 \\(r = S/s\\)”，而是把内心与外接圆连成一个完整的圆周共圆网络。",
+      "sample_problem_ids": [
+        "egmo-2020-day2-English-questions-q5",
+        "egmo-2021-day2-English-questions-q4",
+        "egmo-2022-day1-English-questions-q1",
+        "cmo-2024-both-days-combined-q2"
+      ]
+    },
+    {
+      "name": "根轴-根心三线共点模型",
+      "tier": "L2 · 联赛/CMO",
+      "prototype": "证明三条直线（通常是多圆公共弦、中垂线、或等幂线）交于一点，或某点在公共弦上。",
+      "key_ideas": [
+        "检查直线两侧是否能配出圆（利用 90 度角构造直径圆、或四点共圆生成辅助圆）。",
+        "把欲证共点的三条线分别识别为三个圆两两的根轴，再排除三圆心共线即证。"
+      ],
+      "evolution_from_gaokao": "以“圆幂等式”取代求两直线交点坐标再代入第三条直线的苦力运算。",
+      "sample_problem_ids": [
+        "chsmo-2024-images-ab69f49935-combined-q2",
+        "chsmo-2025-scoped-A-additional-questions-q1",
+        "cmo-2025-images-ba37a1fa50-combined-q2",
+        "egmo-2023-day2-ChineseSimplified-questions-q6"
+      ]
+    },
+    {
+      "name": "切圆反演与 \\(\\sqrt{bc}\\) 对称反演模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "内切圆、外接圆及与两边和外接圆相切的圆（如伪内切圆、Mixtilinear 圆）间的切点共线或相切。",
+      "key_ideas": [
+        "所有圆都过点 \\(O\\)？直接以 \\(O\\) 为中心作反演，过 \\(O\\) 的圆变成直线，不过 \\(O\\) 的圆依然是圆。",
+        "在 \\(\\triangle ABC\\) 中绕顶点 \\(A\\) 实施半径 \\(\\sqrt{bc}\\) 的反演再关于内角平分线反射，会把 \\(B\\leftrightarrow C\\)、外接圆 \\(\\leftrightarrow\\) 直线 \\(BC\\)！"
+      ],
+      "evolution_from_gaokao": "高中完全没有的强力拓扑/几何变换工具，专治切圆地狱。",
+      "sample_problem_ids": [
+        "egmo-2024-day1-ChineseSimplified-questions-q2",
+        "imo-2021-main-questions-q3",
+        "imo-2023-main-questions-q2"
+      ]
+    },
+    {
+      "name": "调和四边形与类似中线模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "圆外一点作两切线与割线，或出现类似中线（角平分线对称线）与外接圆交点。",
+      "key_ideas": [
+        "由圆外点 \\(P\\) 切点弦 \\(AB\\) 与任意割线 \\(PCD\\) 立即得到调和四边形 \\(ACBD\\)。",
+        "利用交比不变性向另外的点投射出无穷多组三点共线与垂直平分关系。"
+      ],
+      "evolution_from_gaokao": "将解析几何的极点极线提升到纯综合几何的调和交比框架。",
+      "sample_problem_ids": [
+        "egmo-2022-day2-English-questions-q6",
+        "egmo-2026-day2-ChineseSimplified-questions-q5",
+        "imo-2025-main-questions-q2"
+      ]
+    }
+  ],
+  "virtual_guides": [
+    {
+      "id": "vg_geo_1",
+      "title": "虚拟微例题 3A：用“辅助圆 + 根心”秒解垂心-共圆交点三线共点",
+      "target_gap": "学会“找三圆构造根心”代替暴力倒角或建系",
+      "difficulty": "L2 · 联赛加试",
+      "statement": "在锐角 \\(\\triangle ABC\\) 中，\\(AD, BE\\) 为高，以 \\(AB\\) 为直径的圆交直线 \\(DE\\) 关系外，又设过 \\(A, B\\) 的任意一圆 \\(\\omega\\) 分别再交边 \\(AC, BC\\) 于点 \\(E', D'\\)（异于 \\(A,B\\)），直线 \\(AD'\\) 与 \\(BE'\\) 交于 \\(P\\)。若 \\(D, E\\) 分别是 \\(BC, AC\\) 上的垂足且与 \\(D', E'\\) 构成两圆相交，试说明直线 \\(AB\\)、\\(DE\\) 与另一条公共弦 \\(D'E'\\) 为什么共点（或在特殊情形下平行）。",
+      "hints": [
+        "观察题中的四点共圆：\\(A, B, D, E\\) 四点共圆（以 \\(AB\\) 为直径的圆 \\(\\omega_1\\)），同时题设给出了圆 \\(\\omega\\) 过 \\(A, B, D', E'\\)。",
+        "还差第三个圆！注意 \\(D,E\\) 和 \\(D',E'\\) 分别在 \\(BC, AC\\) 上，看看 \\(D, E, D', E'\\) 在什么条件下共圆，或者直接看 \\(C, D, E, H\\) 等结构——若另作 \\(\\triangle ABC\\) 外接圆，还是直接考察三个圆 \\(\\omega_1, \\omega, \\omega_2\\)？",
+        "若 \\(D, E, D', E'\\) 共圆（记为 \\(\\omega_2\\)），那么 \\(AB\\) 是 \\(\\omega_1\\) 与 \\(\\omega\\) 的根轴，\\(DE\\) 是 \\(\\omega_1\\) 与 \\(\\omega_2\\) 的根轴，\\(D'E'\\) 是 \\(\\omega\\) 与 \\(\\omega_2\\) 的根轴！"
+      ],
+      "solution_steps": [
+        {
+          "step": "识别三个成对相交的圆",
+          "motivation": "把三条待证共点的直线认成两两交弦（根轴）",
+          "detail": "圆 \\(\\omega_1\\) 过 \\(A, B, D, E\\)；圆 \\(\\omega\\) 过 \\(A, B, D', E'\\)；只要 \\(D, E, D', E'\\) 四点共圆（记为 \\(\\omega_2\\)，例如当 \\(D'E' \\parallel DE\\) 时另行平行），三条直线 \\(AB, DE, D'E'\\) 恰为 \\((\\omega_1,\\omega), (\\omega_1,\\omega_2), (\\omega,\\omega_2)\\) 的两两根轴。"
+        },
+        {
+          "step": "应用根心定理并检查退化（平行）情形",
+          "motivation": "补全严谨性自检 CHK 05",
+          "detail": "若三圆圆心不共线，三条根轴必交于唯一根心；若三圆圆心共线（例如 \\(D'E' \\parallel DE\\)），则三条直线互相平行（交于无穷远点）。"
+        }
+      ],
+      "takeaway": "看到三条直线都是成对圆的公共弦时，别再列坐标求交点，根心定理 3 行直接收官。",
+      "next_real_problem_ids": [
+        "chsmo-2024-images-ab69f49935-combined-q2",
+        "cmo-2025-images-ba37a1fa50-combined-q2"
+      ]
+    },
+    {
+      "id": "vg_geo_2",
+      "title": "虚拟微例题 3B：鸡爪定理 + 反演的“第一步眼力训练”",
+      "target_gap": "把内心、外接圆和切圆题第一时间翻译成熟悉的圆圆/直线关系",
+      "difficulty": "L3 · 决赛过渡",
+      "statement": "在 \\(\\triangle ABC\\) 中，内心为 \\(I\\)，\\(AI\\) 延长线交外接圆 \\(\\Gamma\\) 于 \\(M\\)，过 \\(B, I, C\\) 作圆 \\(\\omega\\)。试在不建系的前提下说明：（1）为何 \\(\\omega\\) 的圆心正是 \\(M\\)？（2）若以 \\(M\\) 为反演中心、\\(MB\\) 为反演半径作反演，\\(\\omega\\) 和直线 \\(BC\\) 分别变成什么？外接圆 \\(\\Gamma\\) 又变成什么？",
+      "hints": [
+        "第（1）问用鸡爪定理标准倒角：计算 \\(\\angle MBI\\) 与 \\(\\angle MIB\\) 是否相等。",
+        "第（2）问注意反演半径恰等于 \\(MB = MC = MI\\)：这意味着 \\(\\omega\\) 正是**反演圆本身**！反演圆上的每一点反演后都不动。",
+        "而外接圆 \\(\\Gamma\\) **经过反演中心 \\(M\\)**，因此反演后它变成一条不经过 \\(M\\) 的直线；它经过不动点 \\(B, C\\)，所以这条直线正是直线 \\(BC\\)！"
+      ],
+      "solution_steps": [
+        {
+          "step": "倒角证明 \\(MB=MC=MI\\)",
+          "motivation": "确认鸡爪圆心位置",
+          "detail": "\\(\\angle MBI = \\angle MBC + \\angle CBI = \\frac{A+B}{2}\\)，同时 \\(\\angle MIB = \\angle IAB + \\angle IBA = \\frac{A+B}{2}\\)，故 \\(MI=MB=MC\\)，即 \\(M\\) 为 \\(\\odot(BIC)\\) 圆心。"
+        },
+        {
+          "step": "观察反演圆与过中心外接圆的惊人对偶",
+          "motivation": "体验反演如何把圆变成直线",
+          "detail": "以 \\((M, MB)\\) 为反演圆（即 \\(\\omega\\) 本身）：\\(\\omega\\) 逐点不变；外接圆 \\(\\Gamma\\) 过 \\(M\\) 且过反演圆上的点 \\(B, C\\)，所以 \\(\\Gamma\\) 的反演像恰是直线 \\(BC\\)，反之直线 \\(BC\\) 的像恰是 \\(\\Gamma\\)！"
+        }
+      ],
+      "takeaway": "这个“鸡爪圆本身做反演圆 \\(\\implies\\) 外接圆 \\(\\leftrightarrow\\) 直线 \\(BC\\)”是解决大量与外接圆、内心相关的深水几何题的超级模板。",
+      "next_real_problem_ids": [
+        "egmo-2020-day2-English-questions-q5",
+        "egmo-2024-day1-ChineseSimplified-questions-q2"
+      ]
+    }
+  ]
+}

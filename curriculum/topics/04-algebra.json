@@ -1,0 +1,214 @@
+{
+  "id": "algebra_ineq_fe",
+  "order": 4,
+  "code": "TOPIC 04",
+  "title": "竞赛代数：多元不等式、函数方程与数列多项式",
+  "subtitle": "从“单变量求导”跃迁到“取等分析、齐次放缩、嵌套代入与差分数列”",
+  "tagline": "这是高考生最亲切但最容易“用错大炮（求导）”的板块；补齐竞赛代数思想后转化率极高。",
+  "gaokao_gap_bridge": "你对单变量导数、基本不等式和常见数列已经非常熟练，但竞赛代数有三大陌生区：① **三元及以上分式不等式**（无法直接求偏导，需靠取等先定方向，再用权方和、切线法、Karamata、调整法）；② **函数方程**（没有具体表达式，靠对称代入、单满射推导出结构，并严防逐点正负号陷阱）；③ **多项式整值与复根/递推收敛分析**。",
+  "recommended_conclusions": [
+    "c_titu",
+    "c_tangent",
+    "c_karamata",
+    "c_schur",
+    "c_cauchy_fe",
+    "c_char_root"
+  ],
+  "recommended_lab_ids": [
+    "lab_tangent"
+  ],
+  "syllabus_matrix": [
+    {
+      "code": "A1",
+      "name": "基本不等式进阶、Cauchy-Schwarz、Hölder 与权方和",
+      "gaokao_baseline": "二元 \\(a+b\\ge 2\\sqrt{ab}\\) 与凑配均值。",
+      "chsmo_standard": "三元及 \\(n\\) 元轮换分式不等式、齐次化、权方和配合添项配齐次、Cauchy 配重系数。",
+      "cmo_frontier": "带边界取等或非对称权重的 Hölder / 排序不等式与 Abel 变换技巧。",
+      "key_methods": "先查取等点是中心还是边界；齐次化使分子分母次数匹配；权方和前检查非负性。",
+      "common_blindspots": "对不满足全正条件的变量套用权方和；齐次化前没把非齐次约束（如 \\(abc=1\\)）代换进去。"
+    },
+    {
+      "code": "A2",
+      "name": "切线法、凸函数（Jensen/Karamata）与调整法",
+      "gaokao_baseline": "单变量求导判断凹凸性与切线放缩。",
+      "chsmo_standard": "将固定和的多元对称式用切线放缩化为一元不等式；利用 Karamata 优超处理离散有序向量；调整法将一般变量逐步移向极值配置。",
+      "cmo_frontier": "部分边界取等时的半凸切线法（如局部凹、全局跨过拐点的分段放缩）与 Lagrange 乘子检验极值。",
+      "key_methods": "作差因式分解 \\(f(x)-f(1)-f'(1)(x-1) = \\frac{(x-1)^2 P(x)}{Q(x)}\\) 验证全区间符号。",
+      "common_blindspots": "在「Lab 3」中能直观看到：仅检查 \\(x=1\\) 的二阶导就开始套切线法，在边界 \\(x\\to 3\\) 处往往反向越界！"
+    },
+    {
+      "code": "A3",
+      "name": "Schur 不等式、\\(pqr\\) 法与三元代数恒等变形",
+      "gaokao_baseline": "三元立方和公式与简单因式分解。",
+      "chsmo_standard": "引入初等对称多项式 \\(p=a+b+c, q=ab+bc+ca, r=abc\\)，配合 Schur 把高次对称不等式直接写成关于 \\(r\\) 的一次或二次不等式。",
+      "cmo_frontier": "SOS（平方和分解）与多取等点不等式构造。",
+      "key_methods": "遇到对称三次/四次多项式，用 \\(p,q,r\\) 表示后判断关于 \\(r\\) 的线性单调性，取最端 \\(r\\) 值只需验证两类极值（两数相等或一数为 0）。",
+      "common_blindspots": "轮换不等式（如 \\(\\sum a^2 b\\)）不能直接写成 \\(p,q,r\\) 的线性式，不可误当对称式展开。"
+    },
+    {
+      "code": "A4",
+      "name": "函数方程（单满射、代入策略与柯西方程归约）",
+      "gaokao_baseline": "已知函数表达式求解析式、抽象函数奇偶单调性。",
+      "chsmo_standard": "构造 \\(P(x,y)\\) 命题体系：求 \\(f(0)\\)、证明单射/满射、诱导对合 \\(f(f(x))=x\\)、归约到 \\(\\mathbb{Q}\\) 或 \\(\\mathbb{R}\\) 上柯西方程并封堵病态解。",
+      "cmo_frontier": "含不等式约束的函数方程（函数不等式）与离散递推型函数方程。",
+      "key_methods": "每做出一个局部结论（如 \\(f\\) 单射）立刻标记，尝试找一个自变量组合使内层值相等从而脱去外层 \\(f\\)。",
+      "common_blindspots": "得出 \\(f(x)^2 = x^2\\) 后直接断言 \\(f\\equiv x\\) 或 \\(f\\equiv -x\\)；找到候选解后忘记回代检验；无条件使用 \\(f(x+y)=f(x)+f(y)\\Rightarrow f(x)=cx\\)。"
+    },
+    {
+      "code": "A5",
+      "name": "多项式理论与非线性递推数列",
+      "gaokao_baseline": "二次/三次多项式韦达定理、等差等比与裂项求和。",
+      "chsmo_standard": "整系数多项式整除性 \\(a-b\\mid P(a)-P(b)\\)、差分恒等式、复根单位圆与模长估值；单调有界递推与取整/周期渐近。",
+      "cmo_frontier": "不可约准则、多变量多项式插值（Lagrange 插值）与不动点迭代极值。",
+      "key_methods": "多项式首选 Lagrange 插值或差分；递归数列首选不动点单调区间分析 + 放缩极限。",
+      "common_blindspots": "默认所有实系数多项式都有实根，或遗漏高次项系数为 0 时的降次退化情况。"
+    }
+  ],
+  "core_models": [
+    {
+      "name": "“查取等 → 定工具”三元不等式决策模型",
+      "tier": "L2 · 联赛核心",
+      "prototype": "对称/轮换分式或根式不等式（加试第 2 题与 EGMO P2/P4 高频）。",
+      "key_ideas": [
+        "第一步代 \\((1,1,1)\\)、\\((t,t,0)\\) 与 \\((1, \\epsilon, \\epsilon)\\) 试探取等点。",
+        "仅中心取等优先切线法/权方和；兼顾边界 \\((t,t,0)\\) 取等则启用 Schur/调整法/\\(pqr\\)。"
+      ],
+      "evolution_from_gaokao": "从“盲试基本不等式”升级为“先由取等位置反推放缩工具”的精准制导。",
+      "sample_problem_ids": [
+        "chsmo-2025-scoped-A-additional-questions-q2",
+        "chsmo-2026-images-6383343cd3-combined-q4",
+        "chsmo-2026-scoped-A-additional-questions-q3",
+        "egmo-2020-day1-English-questions-q2"
+      ]
+    },
+    {
+      "name": "函数方程脱壳与正则性归约模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "确定所有 \\(f: \\mathbb{R}\\to\\mathbb{R}\\) 或 \\(\\mathbb{Q}^+\\to\\mathbb{Q}^+\\) 满足双变量嵌套恒等式。",
+      "key_ideas": [
+        "构造命题 \\(P(x,y)\\)，依次探索 \\(y=0, x=0, y=-x, y=f(x)\\)。",
+        "证明单射（用来消去最外层 \\(f\\)）或找出正性 \\(x>0 \\Rightarrow f(x)>0\\) 来防止出现 Hamel 基非连续解。"
+      ],
+      "evolution_from_gaokao": "高考“赋值法求函数值”的终极形态：不仅赋值，更要系统性地证明唯一性与全部函数结构。",
+      "sample_problem_ids": [
+        "egmo-2021-day1-English-questions-q2",
+        "egmo-2022-day1-English-questions-q2",
+        "egmo-2026-day1-ChineseSimplified-questions-q3",
+        "imo-2024-main-questions-q6"
+      ]
+    },
+    {
+      "name": "对称多项式幂和估值与复模长放缩模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "利用复数模长或初等对称多项式连接代数方程解的存在性与大小极值。",
+      "key_ideas": [
+        "把高次对称幂和转化成 \\(e_1, e_2, \\dots\\) 的牛顿恒等式，利用判别式或复根共轭配对控制实根约束。"
+      ],
+      "evolution_from_gaokao": "突破高中三次函数求导极限，直接用代数结构与复平面模长性质控界。",
+      "sample_problem_ids": [
+        "cmo-2025-images-ba37a1fa50-combined-q1",
+        "cmo-2025-images-ba37a1fa50-combined-q5",
+        "cmo-2024-both-days-combined-q6"
+      ]
+    }
+  ],
+  "virtual_guides": [
+    {
+      "id": "vg_alg_1",
+      "title": "虚拟微例题 4A：切线法为何会在端点反水？（Lab 3 配套导引）",
+      "target_gap": "把高考“一阶导/二阶导局部凹凸”习惯升级为“全定义域代数验正”",
+      "difficulty": "L2 · 联赛加试",
+      "statement": "设正实数 \\(a,b,c\\) 满足 \\(a+b+c=3\\)。（1）求证：\\(\\frac{a}{a^2+2} + \\frac{b}{b^2+2} + \\frac{c}{c^2+2} \\le 1\\)；（2）若把函数换成 \\(g(x) = \\frac{1}{1+x^2}\\)，在 \\(a=b=c=1\\) 处有 \\(g(1)=\\frac{1}{2}, g'(1)=-\\frac{1}{2}\\)，能否用切线 \\(y = \\frac{1}{2} - \\frac{1}{2}(x-1)\\) 证明 \\(\\sum g(x_i) \\ge \\frac{3}{2}\\)？",
+      "hints": [
+        "先对第（1）问的函数 \\(f(x)=\\frac{x}{x^2+2}\\) 在 \\(x=1\\) 求切线：\\(f(1)=\\frac{1}{3}, f'(1)=\\frac{1}{9}\\)。不要猜符号，直接作差 \\(f(x) - \\frac{1}{3} - \\frac{1}{9}(x-1)\\) 通分因式分解！",
+        "对于第（2）问，测试边界附近取值，如 \\((a,b,c) = (2.8, 0.1, 0.1)\\) 或者计算 \\(g(x) - (1 - \\frac{x}{2})\\) 的分子因式！",
+        "你会发现 \\(g(x) - \\left(1 - \\frac{x}{2}\\right) = \\frac{(x-1)^2(x)}{2(1+x^2)}\\) —— 哦？等等！检查它的正负号：正数时它居然总是对的！那什么函数会失效？试试 \\(g(x) = \\frac{1}{1+x^2}\\) 求**上界**，或者 \\(h(x) = \\frac{x}{x^2+1}\\) 的切线！去 Lab 3 一试便知。"
+      ],
+      "solution_steps": [
+        {
+          "step": "第（1）问严格作差因式分解",
+          "motivation": "用代数恒等式取代不严谨的二阶导判断",
+          "detail": "\\(\\frac{x}{x^2+2} - \\frac{x+2}{9} = \\frac{9x - (x+2)(x^2+2)}{9(x^2+2)} = \\frac{-(x-1)^2(x+4)}{9(x^2+2)} \\le 0\\)。对一切 \\(x > 0\\) 恒成立！三项相加即得 \\(\\le \\frac{a+b+c+6}{9} = 1\\)。"
+        },
+        {
+          "step": "检验切线不等式的边界失效现象",
+          "motivation": "理解切线法成功的关键在于“剩余因子在全区间不变号”",
+          "detail": "对于 \\(h(x)=\\frac{x}{x^2+1}\\)（在 \\(x=1\\) 处水平切线 \\(y=\\frac{1}{2}\\)），因为最大值为 \\(1/2\\) 可以用水平切线，但若换成 \\(f_2(x)=\\frac{x}{x^2+0.4}\\) 或对称点移到非极值点，剩余一次因子 \\((x - x_{\\text{bad}})\\) 就会在定义域 \\((0,3)\\) 内穿零变号！"
+        }
+      ],
+      "takeaway": "切线法只负责“猜出放缩直线”，真正的证明必须靠通分因式分解出一个平方因子 \\((x-x_0)^2\\) 并验证剩余因子在整个可行域 \\((0,3)\\) 同号。",
+      "next_real_problem_ids": [
+        "chsmo-2025-scoped-A-additional-questions-q2",
+        "chsmo-2026-images-6383343cd3-combined-q4"
+      ]
+    },
+    {
+      "id": "vg_alg_2",
+      "title": "虚拟微例题 4B：函数方程的“逐点符号陷阱”破解",
+      "target_gap": "防止因直接对 \\(f(x)^2=x^2\\) 开方而漏掉构造性检验或混取解",
+      "difficulty": "L2 · 联赛加试",
+      "statement": "求所有函数 \\(f: \\mathbb{R} \\to \\mathbb{R}\\)，使得对任意实数 \\(x, y\\)，都有 \\(f(x^2 + f(y)) = y + f(x)^2\\)。",
+      "hints": [
+        "先令 \\(x=0\\) 看看结构：\\(f(f(y)) = y + f(0)^2\\)！这个式子立刻说明了什么？（单射还是满射？两者都有！）",
+        "因为 \\(y\\) 可以取遍所有实数，右端 \\(y + f(0)^2\\) 也能取遍所有实数，所以 \\(f\\) 既是满射也是单射！从而存在 \\(a\\) 使 \\(f(a)=0\\)。",
+        "把 \\(x=a\\) 和 \\(y=0\\) 代入试试，先算出 \\(f(0)=0\\)，进而得到 \\(f(f(y))=y\\) 与 \\(f(x^2)=f(x)^2\\)。最后怎样从 \\(f(x)^2=x^2\\) 严密证明只能是 \\(f(x)\\equiv x\\) 而不能逐点混取 \\(\\pm x\\)？"
+      ],
+      "solution_steps": [
+        {
+          "step": "证明单满射并确定 \\(f(0)=0\\)",
+          "motivation": "用令 \\(x=0\\) 快速剥离内层嵌套",
+          "detail": "令 \\(x=0\\) 得 \\(f(f(y)) = y + f(0)^2\\)，右端对 \\(y\\) 是一一对应，故 \\(f\\) 既单射又满射。取 \\(a\\) 使 \\(f(a)=0\\)，令 \\(x=a, y=0\\) 得 \\(f(a^2+f(0)) = 0\\)，由单射得 \\(a^2+f(0)=a\\)。再由 \\(f(0)=f(f(a))=a+f(0)^2\\) 消元（或令 \\(y=a\\) 得 \\(f(x^2)=a+f(x)^2\\)，取 \\(x=0\\) 得 \\(f(0)=a+f(0)^2\\) 与前式相加得 \\(a^2+2f(0)^2=0\\)），故 \\(a=f(0)=0\\)！"
+        },
+        {
+          "step": "推导 \\(f(x^2)=f(x)^2\\) 与保序/加性",
+          "motivation": "绝对不能直接由 \\(f(x)^2=x^2\\) 开方了事",
+          "detail": "于是 \\(f(f(y))=y\\) 且 \\(f(x^2)=f(x)^2 \\ge 0\\)。把 \\(y\\) 换成 \\(f(y)\\) 代入原式得 \\(f(x^2+y) = f(y) + f(x)^2 = f(y) + f(x^2)\\)！因 \\(x^2\\) 取遍一切非负实数，故对所有 \\(u\\ge 0, y\\in\\mathbb{R}\\) 有 \\(f(u+y)=f(u)+f(y)\\)。"
+        },
+        {
+          "step": "用加性 + 非负性封口证明 \\(f(x)\\equiv x\\)",
+          "motivation": "消除逐点符号切换的可能",
+          "detail": "对任意 \\(x>y\\)，写 \\(f(x)-f(y) = f(x-y) = f((\\sqrt{x-y})^2) \\ge 0\\)，结合单射得严格递增，且有 \\(f(x+y)=f(x)+f(y)\\) 对一切实数成立。结合 \\(f(1)=1\\) 与单调性得 \\(f(x)\\equiv x\\)（回代原式验证成立）。"
+        }
+      ],
+      "takeaway": "函数方程的灵魂不在“猜出 \\(f(x)=x\\)”，而在通过 \\(f(u+y)=f(u)+f(y)\\) 与单调性/非负性彻底封死局部符号跳跃的漏洞。",
+      "next_real_problem_ids": [
+        "egmo-2021-day1-English-questions-q2",
+        "egmo-2026-day1-ChineseSimplified-questions-q3"
+      ]
+    },
+    {
+      "id": "vg_alg_3",
+      "title": "虚拟微例题 4C：非线性递推数列的不动点单调夹逼",
+      "target_gap": "把高考求通项思维转化为不动点误差递推与有界极限分析",
+      "difficulty": "L2 · 联赛/CMO",
+      "statement": "已知数列 \\(\\{a_n\\}\\) 满足 \\(a_1 = 2\\)，且 \\(a_{n+1} = \\frac{1}{2}\\left(a_n + \\frac{2}{a_n}\\right)\\)（\\(n \\ge 1\\)）。求证：对任意 \\(n \\ge 1\\)，都有 \\(0 < a_n - \\sqrt{2} \\le \\frac{1}{2^{n-1}}\\)。",
+      "hints": [
+        "先用均值不等式确认 \\(a_n > \\sqrt{2}\\) 且单调递减，这是高考也熟的基本动作。",
+        "但要证明指数级收敛 \\(\\le \\frac{1}{2^{n-1}}\\)，直接算 \\(a_{n+1} - \\sqrt{2}\\) 与 \\(a_n - \\sqrt{2}\\) 的关系！",
+        "写出 \\(a_{n+1} - \\sqrt{2} = \\frac{(a_n - \\sqrt{2})^2}{2a_n}\\)，放缩分母 \\(2a_n > 2\\sqrt{2}\\) 看看能否一举得到压缩比 \\(< 1/2\\)！"
+      ],
+      "solution_steps": [
+        {
+          "step": "确立下界",
+          "motivation": "保证分母放缩安全",
+          "detail": "由均值不等式，对 \\(n \\ge 2\\)，\\(a_n \\ge \\sqrt{2}\\)（且 \\(a_1=2>\\sqrt{2}\\)，由数学归纳法易知 \\(a_n > \\sqrt{2}\\) 恒成立）。"
+        },
+        {
+          "step": "作差构造平方压缩",
+          "motivation": "牛顿迭代核心结构",
+          "detail": "\\(a_{n+1}-\\sqrt{2} = \\frac{a_n^2 - 2\\sqrt{2}a_n + 2}{2a_n} = \\frac{(a_n - \\sqrt{2})^2}{2a_n} < \\frac{a_n - \\sqrt{2}}{2}\\)（因 \\(0 < a_n - \\sqrt{2} < a_n\\)）。"
+        },
+        {
+          "step": "递推收尾并核验初项",
+          "motivation": "注意初项误差 \\(2 - \\sqrt{2} < 1\\)",
+          "detail": "从而 \\(a_n - \\sqrt{2} < \\frac{a_1 - \\sqrt{2}}{2^{n-1}} = \\frac{2-\\sqrt{2}}{2^{n-1}} < \\frac{1}{2^{n-1}}\\)。"
+        }
+      ],
+      "takeaway": "求不出通项的递推题，永远盯着误差 \\(e_n = a_n - L\\) 的递推放大/缩小因子。",
+      "next_real_problem_ids": [
+        "egmo-2022-day2-English-questions-q4",
+        "egmo-2026-day2-ChineseSimplified-questions-q4"
+      ]
+    }
+  ]
+}

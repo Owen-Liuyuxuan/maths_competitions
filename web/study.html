@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="高中数学竞赛（联赛一试/加试 → CMO 决赛）认知断层诊断、专题套路、二级结论红线、互动数学实验室与 240 题阶梯刷题系统。">
+  <title>数学竞赛复赛/决赛专题教学系统 · Math Atlas Study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="study.css">
+  <script src="vendor/katex/katex.min.js" defer></script>
+  <script src="vendor/katex/contrib/auto-render.min.js" defer></script>
+  <script src="study-data.js" defer></script>
+  <script src="data.js" defer onerror="window.__ATLAS_MISSING=true"></script>
+  <script src="study.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#app-main">跳至正文</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="masthead-top">
+      <div class="brand-line">
+        <span class="brand-glyph" aria-hidden="true">∑</span>
+        <span class="eyebrow">GAOKAO BASELINE → CHSMO &amp; CMO · SELF-STUDY SYSTEM</span>
+      </div>
+      <div class="masthead-actions">
+        <a class="back-link" href="./index.html">← 返回 Math Atlas 题库主页</a>
+      </div>
+    </div>
+    <h1 class="site-title">数学竞赛复赛/决赛专题教学系统</h1>
+    <p class="site-lead" id="site-lead">诊断高考→竞赛知识断层 · 补齐数论与组合盲区 · 套路决策与可视化实验室</p>
+    <div class="stat-strip" id="stat-strip" aria-label="题库与个人进度概览"></div>
+  </div>
+</header>
+
+<nav class="primary-nav" aria-label="教学系统导航">
+  <div class="primary-nav-inner">
+    <div class="primary-tabs" id="primary-tabs">
+      <button class="tab-btn active" data-view="overview"><span>01</span> 认知断层与路线</button>
+      <button class="tab-btn" data-view="routines"><span>02</span> 竞赛套路决策树</button>
+      <button class="tab-btn" data-view="topics"><span>03</span> 六大专题与虚拟引导</button>
+      <button class="tab-btn" data-view="conclusions"><span>04</span> 二级结论与红线</button>
+      <button class="tab-btn" data-view="labs"><span>05</span> 互动数学实验室</button>
+      <button class="tab-btn" data-view="workbench"><span>06</span> 240题阶梯题库</button>
+    </div>
+    <a class="nav-atlas-link" href="./index.html" title="返回 Math Atlas 题库主页">题库主页 ↗</a>
+  </div>
+</nav>
+
+<main id="app-main" class="app-main">
+  <div id="view-root" class="view-root">
+    <p class="loading-note">正在载入专题讲义、二级结论手册与 240 题阶梯索引…</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div>
+      <strong>MATH ATLAS · 复赛/决赛专题教学系统</strong>
+      <p id="footer-disclaimer"></p>
+    </div>
+    <div class="footer-meta">
+      <a href="./index.html">切换至真题原卷索引 ↗</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="study-drawer" class="drawer" aria-labelledby="drawer-title">
+  <div class="drawer-head">
+    <div class="drawer-title-wrap">
+      <p class="eyebrow" id="drawer-meta"></p>
+      <h2 id="drawer-title"></h2>
+      <p class="drawer-subtitle" id="drawer-subtitle"></p>
+    </div>
+    <div class="drawer-head-right">
+      <a id="drawer-atlas-link" class="outline-btn" href="./index.html" target="_blank" rel="noopener">在 Math Atlas 题库中打开 ↗</a>
+      <button id="drawer-close" class="close-btn" aria-label="关闭题目抽屉">×</button>
+    </div>
+  </div>
+
+  <div class="drawer-status-bar">
+    <span class="status-label">训练状态：</span>
+    <div class="status-pills" id="drawer-status-pills"></div>
+    <span class="drawer-tier-info" id="drawer-tier-info"></span>
+  </div>
+
+  <div class="drawer-tabs" id="drawer-tabs" role="tablist">
+    <button class="dtab active" data-dtab="problem">① 题目定位与题面</button>
+    <button class="dtab" data-dtab="hints">② 渐进防剧透提示</button>
+    <button class="dtab" data-dtab="blind">③ 易错红线与复盘</button>
+    <button class="dtab" data-dtab="links">④ 关联专题与结论</button>
+    <button class="dtab" data-dtab="notes">⑤ 我的复盘笔记</button>
+  </div>
+
+  <div class="drawer-body" id="drawer-body"></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

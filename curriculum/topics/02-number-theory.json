@@ -1,0 +1,243 @@
+{
+  "id": "number_theory_core",
+  "order": 2,
+  "code": "TOPIC 02",
+  "title": "初等数论从零到决赛：整除、同余与算术结构",
+  "subtitle": "补齐新高考最大知识空白：建立逐素数 \\(v_p\\) 账本与模算术思维",
+  "tagline": "数论是高中竞赛最具性价比的板块——概念极其凝练，一旦补齐工具链就能稳拿加试和 CMO 大量分数。",
+  "gaokao_gap_bridge": "高中课本几乎不教初等数论，导致很多高分考生在联赛加试看到 \\(2^n - 1 \\mid 3^m - 1\\) 或 \\(p \\mid x^2 + y^2\\) 时只能干瞪眼。事实上，竞赛数论的核心武器高度模块化：就是**把整数拆成素数幂的乘法（算术基本定理），再用同余（CRT/欧拉/阶）与赋值（\\(v_p\\)/LTE）逐个击破**。",
+  "recommended_conclusions": [
+    "c_lte",
+    "c_order",
+    "c_crt",
+    "c_qr",
+    "c_vieta_jump"
+  ],
+  "recommended_lab_ids": [
+    "lab_nt"
+  ],
+  "syllabus_matrix": [
+    {
+      "code": "N1",
+      "name": "整除、带余除法、gcd/lcm 与裴蜀定理",
+      "gaokao_baseline": "仅了解奇偶性、合数质数与辗转相除法名字。",
+      "chsmo_standard": "整除性质链（\\(a\\mid b, a\\mid c \\Rightarrow a\\mid bx+cy\\)）、\\(\\gcd(a,b)=ax+by\\)、连续整数互素与十进制数位整除。",
+      "cmo_frontier": "欧几里得迭代与 \\(\\gcd(a^m-1, a^n-1) = a^{\\gcd(m,n)}-1\\) 在序列与函数方程中的应用。",
+      "key_methods": "线性组合消去高次项、引入 \\(d=\\gcd(a,b)\\) 令 \\(a=da_1, b=db_1\\) 化互素。",
+      "common_blindspots": "误以为 \\(a \\mid bc\\) 就能推出 \\(a \\mid b\\) 或 \\(a \\mid c\\)（必须前提是 \\(a\\) 为素数或与另一项互素！）。"
+    },
+    {
+      "code": "N2",
+      "name": "同余算术、中国剩余定理（CRT）与完全剩余系",
+      "gaokao_baseline": "基本没有系统的同余符号与逆元意识。",
+      "chsmo_standard": "同余方程组、模逆元、模 3/4/8/9/11 筛选平方数与立方数、利用 CRT 逐个素数构造所需整数。",
+      "cmo_frontier": "原根构造与剩余类分布估计。",
+      "key_methods": "用平方数 \\(\\equiv 0,1 \\pmod 4\\) 或 \\(\\pmod 8\\) 直接否定丢番图方程；CRT 拼装存在性构造。",
+      "common_blindspots": "同余两边直接约去公因子 \\(c\\) 时，忘记同时把模数除以 \\(\\gcd(c, m)\\)。"
+    },
+    {
+      "code": "N3",
+      "name": "费马小定理、欧拉定理、阶与原根",
+      "gaokao_baseline": "零基础。",
+      "chsmo_standard": "\\(a^{\\varphi(m)}\\equiv 1\\pmod m\\)、阶的整除性质 \\(a^k\\equiv 1\\iff \\mathrm{ord}_m(a)\\mid k\\)、寻找“最小素因子 \\(p\\)”构造阶的矛盾。",
+      "cmo_frontier": "奇素数原根的存在性与应用、Zsigmondy 本原素因子定理思路。",
+      "key_methods": "对形如 \\(a^n-1\\) 的素因子 \\(p\\) 立即列 \\(\\mathrm{ord}_p(a)\\mid n\\) 与 \\(\\mathrm{ord}_p(a)\\mid p-1\\)。",
+      "common_blindspots": "忘记验证底数与模数互素就套用欧拉定理；错以为任何模数 \\(m\\) 都有原根。"
+    },
+    {
+      "code": "N4",
+      "name": "\\(p\\)-进赋值 \\(v_p\\)、Legendre 公式与 LTE 升幂引理",
+      "gaokao_baseline": "零基础。",
+      "chsmo_standard": "用 \\(v_p(n!) = \\sum \\lfloor n/p^k \\rfloor\\) 估算阶乘整除；用 LTE 引理精确算出 \\(v_p(a^n \\pm b^n)\\) 并夹逼指数上界。",
+      "cmo_frontier": "数论递推序列的 \\(v_p\\) 周期/增长结构、Hensel 升幂构造。",
+      "key_methods": "把“\\(A \\mid B\\)”等价改写为“对一切素数 \\(p\\)，\\(v_p(A) \\le v_p(B)\\)”。",
+      "common_blindspots": "把 LTE 奇素数公式误用于 \\(p=2\\)；忽略 \\(p \\nmid a,b\\) 或 \\(p \\mid (a-b)\\) 的前提条件。"
+    },
+    {
+      "code": "N5",
+      "name": "二次剩余、平方数判定与局部素因子方法",
+      "gaokao_baseline": "仅会配方法看完全平方式。",
+      "chsmo_standard": "欧拉判别法、\\(\\left(\\frac{-1}{p}\\right)\\) 与 \\(\\left(\\frac{2}{p}\\right)\\)、利用 \\(p\\equiv 3\\pmod 4\\) 阻断 \\(x^2+y^2\\) 整除；相邻平方数夹逼（\\(k^2 < N < (k+1)^2\\)）。",
+      "cmo_frontier": "二次互反律在多项式素因子集合（Schur 定理思路）与无穷多解分析中的应用。",
+      "key_methods": "大小夹逼（适合多项式成为平方数）+ 模素数二次剩余否定存在性。",
+      "common_blindspots": "忘记 \\(x^2 \\equiv a \\pmod{p^2}\\) 与 \\(\\pmod p\\) 的区别；在 \\(p\\equiv 3\\pmod 4\\) 整除 \\(x^2+y^2\\) 时忘记也能同时整除 \\(x\\) 和 \\(y\\)。"
+    },
+    {
+      "code": "N6",
+      "name": "丢番图方程：无穷递降法与韦达跳跃",
+      "gaokao_baseline": "仅会用整数枚举解一次不定方程。",
+      "chsmo_standard": "分解因式定有限解、模筛选、Fermat 无穷递降、对称二次式的极小解韦达跳跃。",
+      "cmo_frontier": "多变量混合指数方程（如 Catalan 型局部因子逼近）与 Pell 方程解族结构。",
+      "key_methods": "假定最小解后用 \\(x' = ky - x\\) 或代换 \\((x,y)=d(x_1,y_1)\\) 造出更小正整数解。",
+      "common_blindspots": "丢番图方程未检验边界小解（如 \\(x=0,1\\) 或两变元相等）；韦达跳跃漏掉 \\(x'=0\\) 的基例推导。"
+    }
+  ],
+  "core_models": [
+    {
+      "name": "幂指整除与 LTE 赋值夹逼模型",
+      "tier": "L2 · 联赛核心",
+      "prototype": "求解指数方程 \\(a^x - b^y = c\\) 或证明无穷递推/乘积中素因子幂次增长律。",
+      "key_ideas": [
+        "先取模小素数确定未知数的奇偶性或模 3/4 余数。",
+        "一旦确认 \\(p \\mid a-b\\)（或 \\(a+b\\)），用 LTE 将指数 \\(n\\) 中的 \\(v_p(n)\\) 与外层上界比较，把指数级增长压回有限范围。"
+      ],
+      "evolution_from_gaokao": "高考遇到指数未知数只能取对数近似；数论用离散的 \\(p\\)-进对数 \\(v_p\\) 实现精确整除求解。",
+      "sample_problem_ids": [
+        "egmo-2020-day1-English-questions-q1",
+        "imo-2022-main-questions-q5",
+        "imo-2024-main-questions-q2"
+      ]
+    },
+    {
+      "name": "阶与最小素因子锁死模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "遇到 \\(n \\mid a^n - 1\\)（证明 \\(n=1\\)）或无穷整数集合的公共素因子限制。",
+      "key_ideas": [
+        "取 \\(n\\) 的**最小素因子** \\(p\\)，则 \\(\\gcd(p-1, n) = 1\\)！",
+        "结合 \\(\\mathrm{ord}_p(a) \\mid n\\) 与 \\(\\mathrm{ord}_p(a) \\mid p-1\\)，立刻得出 \\(\\mathrm{ord}_p(a) \\mid \\gcd(n, p-1) = 1\\) 从而 \\(p \\mid a-1\\)。"
+      ],
+      "evolution_from_gaokao": "“最小素因子 + 阶的互素锁死”是竞赛数论最优雅的通用招式之一，完全脱离高中代数技巧。",
+      "sample_problem_ids": [
+        "chsmo-2025-scoped-A-additional-questions-q3",
+        "egmo-2024-day1-ChineseSimplified-questions-q3",
+        "egmo-2025-day1-ChineseSimplified-questions-q1"
+      ]
+    },
+    {
+      "name": "平方数夹逼与二次剩余分布模型",
+      "tier": "L3 · 决赛攻坚",
+      "prototype": "多项式 \\(P(n)\\) 为完全平方数、或讨论形如 \\(a_n^2 + b\\) 的素因子与递推序列平方项。",
+      "key_ideas": [
+        "当 \\(P(n)\\) 次数为偶数且首项系数为正平方数时，对大 \\(n\\) 把 \\(P(n)\\) 夹在两个相邻平方 \\((Q(n)+c)^2\\) 与 \\((Q(n)+c+1)^2\\) 之间。",
+        "若夹不住或含未知参数，利用 \\(\\left(\\frac{D}{p}\\right)\\) 寻找素数使二次多项式无模根。"
+      ],
+      "evolution_from_gaokao": "从简单的配完全平方式升级为渐近夹逼 + 局部模素数障碍。",
+      "sample_problem_ids": [
+        "chsmo-2026-scoped-A-round1-questions-q4",
+        "egmo-2020-day2-English-questions-q6",
+        "egmo-2022-day1-English-questions-q3",
+        "cmo-2024-both-days-combined-q5"
+      ]
+    },
+    {
+      "name": "十进制位值/取整与 CRT 构造模型",
+      "tier": "L2 · 联赛核心",
+      "prototype": "删位、数字和、最近整数函数或构造具有特定约数/整除性质的整数序列。",
+      "key_ideas": [
+        "十进制拆成 \\(10^k A + B\\) 关注模 9（数字和不变）与模 \\(2^k, 5^k\\)（末几位）。",
+        "要构造满足多条整除要求的数时，为每条要求分配互不冲突的素数，用 CRT 一次性解出。"
+      ],
+      "evolution_from_gaokao": "从十进制枚举技巧上升到同余系统性与 CRT 构造。",
+      "sample_problem_ids": [
+        "chsmo-2025-scoped-A-additional-questions-q3",
+        "chsmo-2026-images-6383343cd3-combined-q3",
+        "cmo-2025-images-ba37a1fa50-combined-q6",
+        "imo-2024-main-questions-q1"
+      ]
+    }
+  ],
+  "virtual_guides": [
+    {
+      "id": "vg_nt_1",
+      "title": "虚拟微例题 2A：为什么最小素因子能让阶直接坍缩？",
+      "target_gap": "从“不会分析未知合数 \\(n\\)”过渡到“最小素因子 + 阶”",
+      "difficulty": "L2 · 联赛加试入门",
+      "statement": "求证：不存在大于 \\(1\\) 的整数 \\(n\\)，使得 \\(n \\mid 2^n - 1\\)。",
+      "hints": [
+        "\\(n\\) 是合数还是素数不知道，怎么对付一个一般正整数？取 \\(n\\) 的**最小素因子** \\(p\\)！",
+        "因为 \\(p\\) 是最小素因子，所以 \\(n\\) 的所有素因子都 \\(\\ge p\\)，这意味着 \\(n\\) 和 \\(p-1\\) 有什么关系？",
+        "写下 \\(p \\mid 2^n - 1\\)，令 \\(d = \\mathrm{ord}_p(2)\\)，结合 \\(d \\mid n\\) 和 \\(d \\mid p-1\\) 看看会发生什么！"
+      ],
+      "solution_steps": [
+        {
+          "step": "排除 \\(p=2\\) 并取最小素因子",
+          "motivation": "先处理奇偶性再切入一般素因子",
+          "detail": "因 \\(2^n-1\\) 为奇数，\\(n\\) 必为奇数。假设 \\(n > 1\\)，设 \\(p\\) 为 \\(n\\) 的最小素因子，则 \\(p \\ge 3\\)。"
+        },
+        {
+          "step": "利用最小性建立互素条件",
+          "motivation": "将未知的 \\(n\\) 与已知的 \\(p-1\\) 割断公因子",
+          "detail": "\\(p-1\\) 的任何素因子都严格小于 \\(p\\)，而 \\(n\\) 没有小于 \\(p\\) 的素因子，因此 \\(\\gcd(n, p-1) = 1\\)。"
+        },
+        {
+          "step": "利用阶的双重整除锁死矛盾",
+          "motivation": "把 \\(p \\mid 2^n - 1\\) 翻译成阶的整除",
+          "detail": "由 \\(2^n \\equiv 1 \\pmod p\\) 得 \\(d = \\mathrm{ord}_p(2) \\mid n\\)；由费马小定理 \\(2^{p-1}\\equiv 1\\pmod p\\) 得 \\(d \\mid p-1\\)。故 \\(d \\mid \\gcd(n, p-1) = 1 \\implies d=1 \\implies p \\mid 2^1 - 1 = 1\\)，矛盾！"
+        }
+      ],
+      "takeaway": "“最小素因子 \\(p\\) \\(\\implies\\) \\(\\gcd(n, p-1)=1\\)”几乎是解决 \\(n \\mid a^n - 1\\) 类问题的万能起手式。",
+      "next_real_problem_ids": [
+        "egmo-2024-day1-ChineseSimplified-questions-q3",
+        "imo-2023-main-questions-q1"
+      ]
+    },
+    {
+      "id": "vg_nt_2",
+      "title": "虚拟微例题 2B：LTE 升幂引理与 \\(p=2\\) 的经典坑",
+      "target_gap": "建立 \\(v_p\\) 指数账本思维，同时牢记 \\(p=2\\) 红线",
+      "difficulty": "L2 · 联赛核心",
+      "statement": "（1）求正整数 \\(n\\) 使得 \\(3^n - 1\\) 能被 \\(5^2\\) 整除的最简同余条件；（2）若改为要使 \\(3^n - 1\\) 能被 \\(2^5 = 32\\) 整除，求最小正整数 \\(n\\)，并对比直接套用奇素数公式会犯什么错。",
+      "hints": [
+        "第（1）问中，\\(5\\) 不能直接整除 \\(3-1=2\\)！必须先把 \\(3^n \\equiv 1 \\pmod 5\\) 的最小周期找出来（\\(3^4 \\equiv 1 \\pmod 5\\)）。",
+        "记 \\(n = 4k\\)，于是 \\(3^n - 1 = 81^k - 1^k\\)，现在 \\(5 \\mid 81 - 1 = 80\\) 终于满足 LTE 前提了！",
+        "第（2）问中 \\(p=2\\)，且 \\(4 \\nmid (3-1)\\)。请先检查 \\(n\\) 必须为偶数，然后拆出 \\(3^2 - 1 = 8\\) 或直接套用 \\(p=2\\) 双项 LTE 公式！"
+      ],
+      "solution_steps": [
+        {
+          "step": "先满足前置整除条件 \\(5 \\mid 3^n - 1\\)",
+          "motivation": "切忌不看前提直接对 \\(3^n-1\\) 套 LTE",
+          "detail": "\\(\\mathrm{ord}_5(3) = 4\\)，故 \\(5 \\mid 3^n - 1 \\iff 4 \\mid n\\)。设 \\(n = 4k\\)，则 \\(3^n - 1 = (3^4)^k - 1^k = 81^k - 1\\)。"
+        },
+        {
+          "step": "应用奇素数 LTE",
+          "motivation": "精确计算 5 的指数",
+          "detail": "因 \\(5 \\mid 81-1\\) 且 \\(5 \\nmid 81\\)，由 LTE 得 \\(v_5(81^k - 1) = v_5(80) + v_5(k) = 1 + v_5(k)\\)。欲使结果 \\(\\ge 2\\)，当且仅当 \\(5 \\mid k\\)，即 \\(20 \\mid n\\)。"
+        },
+        {
+          "step": "处理 \\(p=2\\) 并避开错误公式",
+          "motivation": "体验 \\(v_2(a+b)\\) 的贡献",
+          "detail": "若错套奇素数公式，会算成 \\(v_2(3-1)+v_2(n)=1+v_2(n)\\) 从而误答 \\(n=16\\)。真实情况：\\(n\\) 为奇数时 \\(v_2(3^n-1)=1\\)；\\(n\\) 为偶数时，\\(v_2(3^n-1)=v_2(3-1)+v_2(3+1)+v_2(n)-1 = 1 + 2 + v_2(n) - 1 = 2 + v_2(n)\\)。要使其 \\(\\ge 5\\)，只需 \\(v_2(n) \\ge 3\\)，即最小正整数 \\(n = 8\\)（验算 \\(3^8 - 1 = 6560 = 32 \\times 205\\)）！"
+        }
+      ],
+      "takeaway": "使用 LTE 永远先做两项安检：① 基数差已被 \\(p\\) 整除吗？② \\(p\\) 是奇素数还是 \\(2\\)？",
+      "next_real_problem_ids": [
+        "egmo-2020-day1-English-questions-q1",
+        "imo-2022-main-questions-q5"
+      ]
+    },
+    {
+      "id": "vg_nt_3",
+      "title": "虚拟微例题 2C：用 \\(p \\equiv 3 \\pmod 4\\) 阻断平方和的局部技巧",
+      "target_gap": "体会二次剩余是如何把无穷整数问题在有限模数下击穿的",
+      "difficulty": "L3 · 决赛过渡",
+      "statement": "证明不存在整数 \\(x, y\\) 使得 \\(y^2 = x^3 + 7\\)。",
+      "hints": [
+        "尝试把方程改写成左边是 \\(y^2 + 1\\) 或 \\(y^2 + 4\\)，右边含有二次因式或易于模 4/模 8 讨论的形式！",
+        "先模 4 看 \\(x\\) 的奇偶性：若 \\(x\\) 为偶数，则 \\(y^2 \\equiv 7 \\equiv 3 \\pmod 4\\)，可能吗？若 \\(x\\) 为奇数，再模 8 试试 \\(x \\equiv 1, 3 \\pmod 4\\)！",
+        "当 \\(x \\equiv 1 \\pmod 4\\) 时，把原式两边加 1：\\(y^2 + 1 = x^3 + 8 = (x+2)(x^2 - 2x + 4)\\)。看看 \\(x^2 - 2x + 4\\) 模 4 余几！"
+      ],
+      "solution_steps": [
+        {
+          "step": "模 4 与模 8 排除大部分情形",
+          "motivation": "平方数模 4 只能余 0 或 1",
+          "detail": "若 \\(x\\) 为偶数，\\(y^2 \\equiv 3 \\pmod 4\\) 无解；若 \\(x \\equiv 3 \\pmod 4\\)，则 \\(x^3 + 7 \\equiv 27 + 7 \\equiv 2 \\pmod 4\\)，也不可能是平方数。故必有 \\(x \\equiv 1 \\pmod 4\\)，从而 \\(y\\) 为偶数。"
+        },
+        {
+          "step": "配凑 \\(y^2 + 1\\) 制造模 4 余 3 的奇因子",
+          "motivation": "触发 \\(p \\equiv 3 \\pmod 4\\) 不整除互素平方和",
+          "detail": "两边加 1：\\(y^2 + 1 = x^3 + 8 = (x+2)(x^2 - 2x + 4)\\)。因 \\(x \\equiv 1 \\pmod 4\\)，故 \\(x+2 \\equiv 3 \\pmod 4\\) 且为奇数，而 \\(x^2 - 2x + 4 = (x-1)^2 + 3 \\equiv 3 \\pmod 4\\)。"
+        },
+        {
+          "step": "利用二次剩余推出矛盾",
+          "motivation": "由 \\(p \\mid y^2+1\\) 得 \\(\\left(\\frac{-1}{p}\\right)=1\\)",
+          "detail": "正整数 \\(x^2 - 2x + 4 > 1\\) 且模 4 余 3，因此它必有至少一个素因子 \\(p \\equiv 3 \\pmod 4\\)。于是 \\(p \\mid y^2 + 1 \\implies y^2 \\equiv -1 \\pmod p\\)，与 \\(\\left(\\frac{-1}{p}\\right)=(-1)^{(p-1)/2}=-1\\) 矛盾！"
+        }
+      ],
+      "takeaway": "见到 \\(y^2 = x^3 + c\\)（Mordell 方程），标准动作就是加减常数凑出 \\(y^2 + k^2\\) 与模 4 余 3 的因子。",
+      "next_real_problem_ids": [
+        "egmo-2020-day2-English-questions-q6",
+        "cmo-2024-both-days-combined-q5"
+      ]
+    }
+  ]
+}
